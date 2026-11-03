@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mark III — 3D Render</title>
-<!-- Web copy of the SOLIDWORKS Visualize export in images/V3_Visual (4)/,
+<title>Mark I — 3D Render</title>
+<!-- Web copy of the SOLIDWORKS Visualize export in images/V1_render_4k/,
      made for the inline iframe on work.html: frames downsized to 1600x900 JPG,
      no header, and wheel-zoom left out so the page still scrolls over it. -->
 <script src="js/prototype.js"></script>
@@ -31,8 +31,8 @@
 <div class="hint" id="hint">&larr; drag to rotate &rarr;</div>
 <script>
   window.addEventListener('load', function () {
-    // frame 19 is the front view (frame 1 is the back); intro: null skips the export's default half-spin on load
-    new AC.VR('viewer', 'images/Frame######.jpg', [36, 1], { invert: false, initialPos: [18, 0], intro: null });
+    // frame 10 is the front view; intro: null skips the export's default half-spin on load
+    new AC.VR('viewer', 'images/Frame######.jpg', [36, 1], { invert: false, initialPos: [9, 0], intro: null });
   });
   var hint = document.getElementById('hint');
   ['mousedown', 'touchstart'].forEach(function (ev) {
