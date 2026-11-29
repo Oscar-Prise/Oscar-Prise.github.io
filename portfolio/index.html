@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oscar Luo — Portfolio</title>
+<meta name="description" content="Yuexin (Oscar) Luo: hip exoskeleton hardware development and soft impedance learning for knee exoskeleton control.">
+<meta property="og:title" content="Yuexin (Oscar) Luo — Portfolio">
+<meta property="og:description" content="Hip exoskeleton hardware (three versions, metabolic result) and knee exoskeleton impedance learning.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20y%3D%220.9em%22%20font-size%3D%2290%22%3E%E2%9A%99%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f4f4f2; --card:#fff; --ink:#1f1f1f; --muted:#5f5f5f; --line:#e3e3e0;
+    --link:#3b6aa8; --red:#c8323a; --green:#2f8a4a;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.45;}
+  a{color:var(--link);}
+  main{max-width:1180px;margin:0 auto;padding:28px 16px 40px;}
+  img,video,svg{display:block;max-width:100%;}
+
+  /* header */
+  .top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:28px;}
+  .top h1{margin:0;font-size:clamp(28px,4.5vw,44px);font-weight:700;letter-spacing:.2px;}
+  .top .contact{font-size:16px;display:flex;gap:18px;flex-wrap:wrap;}
+
+  /* project */
+  .project{margin-bottom:56px;}
+  .project h2{font-size:clamp(22px,3vw,30px);margin:0 0 4px;}
+  .status{font-weight:400;color:var(--muted);white-space:nowrap;}
+  .meta{margin:0 0 4px;font-size:17px;}
+  .meta b{display:inline-block;min-width:112px;font-size:20px;font-weight:700;}
+  .hero-video,.wide-video{margin:16px 0 0;background:#000;border-radius:6px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.15);}
+  .hero-video video{width:100%;aspect-ratio:16/9;object-fit:cover;}
+  .wide-video video{width:100%;aspect-ratio:16/9;}
+
+  h3{font-size:20px;margin:34px 0 12px;padding-bottom:4px;border-bottom:1px solid var(--line);}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .card{background:var(--card);border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.1);overflow:hidden;display:flex;flex-direction:column;}
+  .tag{font:600 12px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:12px 14px 0;}
+  .card p{margin:4px 14px 14px;font-size:17px;}
+
+  /* renders */
+  .render{background:#000;display:block;position:relative;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3;outline:none;}
+  .render img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.35);transform-origin:50% 48%;}
+  .render.v1 img{transform-origin:50% 30%;}
+  .render:focus-visible{box-shadow:inset 0 0 0 2px #fff;}
+  .fs-btn{position:absolute;right:8px;bottom:8px;display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:4px;
+          background:rgba(0,0,0,.55);color:#eee;font:12px system-ui,sans-serif;opacity:.8;transition:opacity .15s;}
+  .fs-btn svg{width:16px;height:16px;}
+  .render:hover .fs-btn,.render:focus-visible .fs-btn{opacity:1;}
+
+  /* fullscreen 4K viewer overlay */
+  .viewer{position:fixed;inset:0;z-index:100;background:#000;}
+  .viewer iframe{width:100%;height:100%;border:0;display:block;}
+  .viewer button{position:absolute;top:12px;right:12px;z-index:1;border:0;border-radius:4px;padding:7px 12px;
+                 background:rgba(255,255,255,.88);font:14px system-ui,sans-serif;cursor:pointer;}
+
+  /* results: subgrid keeps every row (media / tag / headline / verdict / figure) aligned across the three cards */
+  .results{display:grid;grid-template-columns:repeat(3,1fr);column-gap:18px;row-gap:0;}
+  .result{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;background:var(--card);border-radius:6px;
+          box-shadow:0 1px 4px rgba(0,0,0,.1);overflow:hidden;}
+  .result .media{width:100%;aspect-ratio:1/1;object-fit:cover;background:#000;}
+  .result .media.photo{object-fit:contain;background:#fff;}
+  .result .headline{font-size:17px;font-weight:700;margin:6px 14px 2px;}
+  .result .verdict{font-size:17px;line-height:1.45;margin:0 14px 12px;color:var(--muted);}
+  .result .media.v1{object-position:50% 30%;}
+  .ok{color:var(--green);} .no{color:var(--red);}
+  .figs{border-top:1px solid var(--line);padding:10px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;}
+  .figs .picto{height:210px;width:auto;}
+  .figs .plot{width:100%;max-width:350px;}  /* plot SVG text is sized for 350px wide = 17px on screen */
+  .figs .metab{width:100%;max-width:350px;}
+
+  footer{text-align:center;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;}
+
+  @media (max-width:820px){
+    .grid3,.results{grid-template-columns:1fr;}
+    .results{row-gap:0;}
+    .result{margin-bottom:18px;}
+    .result .media{aspect-ratio:4/3;}
+  }
+</style>
+</head>
+<body>
+
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 9V4h5M4 4l6 6"/><path d="M20 9V4h-5M20 4l-6 6"/>
+    <path d="M4 15v5h5M4 20l6-6"/><path d="M20 15v5h-5M20 20l-6-6"/>
+  </symbol>
+</svg>
+
+<main>
+
+  <header class="top">
+    <h1>Yuexin (Oscar) Luo</h1>
+    <div class="contact">
+      <a href="mailto:oluo@andrew.cmu.edu">oluo@andrew.cmu.edu</a>
+      <a href="../files/oscar-luo-cv.pdf">CV</a>
+    </div>
+  </header>
+
+  <!-- ================= PROJECT 1: HIP EXOSKELETON ================= -->
+  <section class="project" id="hip">
+    <h2>Hip Exoskeleton Hardware Development</h2>
+    <p class="meta"><b>Role</b> Lead Hardware Developer</p>
+    <p class="meta"><b>Overview</b> Developed a hip exoskeleton to improve human mobility</p>
+
+    <div class="hero-video">
+      <video src="media/running.mp4" poster="media/running-poster.jpg" muted loop playsinline autoplay preload="auto" aria-label="Running with the hip exoskeleton"></video>
+    </div>
+
+    <h3>Details</h3>
+    <div class="grid3">
+      <div class="card">
+        <a class="render v1" href="../images/V1_render_4k/Data/index.html" target="_blank" rel="noopener" aria-label="Open Version 1 4K 360-degree render full screen">
+          <img src="media/mark1-slow.gif" alt="Rotating CAD render of Version 1: commercial-inspired hip exoskeleton" loading="lazy">
+          <span class="fs-btn"><svg><use href="#i-expand"/></svg>Full screen</span>
+        </a>
+        <div class="tag">Version 1</div>
+        <p>Reverse-engineered a commercial hip exoskeleton to test whether it holds up as a research platform.</p>
+      </div>
+      <div class="card">
+        <a class="render" href="../images/V2_render_4k/Data/index.html" target="_blank" rel="noopener" aria-label="Open Version 2 4K 360-degree render full screen">
+          <img src="media/mark2-slow.gif" alt="Rotating CAD render of Version 2: surface-modeled, body-fitted hip exoskeleton" loading="lazy">
+          <span class="fs-btn"><svg><use href="#i-expand"/></svg>Full screen</span>
+        </a>
+        <div class="tag">Version 2</div>
+        <p>Surface-modeled the interface to follow the curvature of the human body.</p>
+      </div>
+      <div class="card">
+        <a class="render" href="../images/V3_render_4k/Data/index.html" target="_blank" rel="noopener" aria-label="Open Version 3 4K 360-degree render full screen">
+          <img src="media/mark3-slow.gif" alt="Rotating CAD render of Version 3: adjustable hip exoskeleton for different users" loading="lazy">
+          <span class="fs-btn"><svg><use href="#i-expand"/></svg>Full screen</span>
+        </a>
+        <div class="tag">Version 3</div>
+        <p>Made the design adjustable, so one device fits different users.</p>
+      </div>
+    </div>
+
+    <h3>Result</h3>
+    <div class="results">
+      <div class="result">
+        <video class="media v1" src="media/v1-walking.mp4#t=0,10" poster="media/v1-walking-poster.jpg" muted playsinline preload="metadata" data-autoplay data-end="10" aria-label="Walking with Version 1"></video>
+        <div class="tag">Version 1</div>
+        <p class="headline">Lightweight, but it shifts on the body</p>
+        <p class="verdict"><span class="ok">✓</span> Light and easy to use &nbsp;<span class="no">✗</span> No anchoring point, so the motor rocks and the encoder misreads the hip angle</p>
+        <div class="figs">
+          <img class="picto" src="media/pictogram-rocking.png" alt="Pictogram: the motor rocks around the hip joint" loading="lazy">
+          <img class="plot" src="media/encoder-v1.svg" alt="Encoder vs hip joint over the gait cycle for Version 1: the encoder trace deviates widely from the true hip angle" loading="lazy">
+        </div>
+      </div>
+      <div class="result">
+        <video class="media" src="../videos/gen2-walking-steady.mp4" poster="../images/gen2-walking-poster.jpg" muted loop playsinline preload="metadata" data-autoplay aria-label="Walking with Version 2"></video>
+        <div class="tag">Version 2</div>
+        <p class="headline">Stable sensing, but it fits only me</p>
+        <p class="verdict"><span class="ok">✓</span> Body-shaped fit keeps the motor still and the encoder reading stable &nbsp;<span class="no">✗</span> Built around one body</p>
+        <div class="figs">
+          <img class="picto" src="media/pictogram-stable.png" alt="Pictogram: the motor stays aligned with the hip joint" loading="lazy">
+          <img class="plot" src="media/encoder-v2.svg" alt="Encoder vs hip joint over the gait cycle for Version 2: the encoder trace closely follows the true hip angle" loading="lazy">
+        </div>
+      </div>
+      <div class="result">
+        <img class="media photo" src="media/v3-k5.jpg" alt="Subject walking on a treadmill in Version 3 while wearing a K5 Cosmed metabolic mask" loading="lazy">
+        <div class="tag">Version 3</div>
+        <p class="headline">Light, adaptable, and cuts walking effort</p>
+        <p class="verdict"><span class="ok">✓</span> Fits most users &nbsp;<span class="ok">✓</span> Lower metabolic cost than walking without the exoskeleton (n = 3)</p>
+        <div class="figs">
+          <img class="metab" src="media/metabolic.svg" alt="Net metabolic rate: NoExo versus ExoOn, a 12.9 ± 5.5 percent reduction across three subjects" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECT 2: KNEE ================= -->
+  <section class="project" id="knee">
+    <h2>Soft Impedance Learning for Knee Exoskeleton Control <span class="status">(Under review)</span></h2>
+    <p class="meta"><b>Role</b> Co-author</p>
+    <p class="meta"><b>Overview</b> Task-agnostic control trained in simulation</p>
+    <div class="wide-video">
+      <video src="media/knee-impedance.mp4" poster="media/knee-poster.jpg" muted playsinline controls controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture oncontextmenu="return false" preload="metadata" data-autoplay aria-label="Soft impedance learning for knee exoskeleton control, captioned overview and results"></video>
+    </div>
+  </section>
+
+  <footer>Yuexin (Oscar) Luo · <a href="mailto:oluo@andrew.cmu.edu">oluo@andrew.cmu.edu</a></footer>
+</main>
+
+<script>
+  // Videos play only while on screen; a viewer's own pause is respected.
+  (function(){
+    var vids = document.querySelectorAll('video[data-autoplay]');
+    vids.forEach(function(v){
+      // Clip-loop: play only the first N seconds (data-end), then restart.
+      var end = parseFloat(v.dataset.end);
+      if (end) v.addEventListener('timeupdate', function(){ if (v.currentTime >= end) { v.currentTime = 0; v.play().catch(function(){}); } });
+      v.addEventListener('pause', function(){
+        if (v.dataset.autoPausing) { delete v.dataset.autoPausing; return; }
+        if (!v.ended && !(end && v.currentTime >= end - 0.3)) v.dataset.userPaused = '1';
+      });
+      v.addEventListener('play', function(){ delete v.dataset.userPaused; });
+    });
+    if (!('IntersectionObserver' in window)) { vids.forEach(function(v){ v.play().catch(function(){}); }); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var v = e.target;
+        if (e.isIntersecting) { if (!v.dataset.userPaused) v.play().catch(function(){}); }
+        else if (!v.paused) { v.dataset.autoPausing = '1'; v.pause(); }
+      });
+    }, {threshold: 0.4});
+    vids.forEach(function(v){ io.observe(v); });
+  })();
+
+  // CAD renders: open the 4K 360° viewer full screen in place (Esc or Close to exit).
+  (function(){
+    function close(ov){ if (document.fullscreenElement) document.exitFullscreen().catch(function(){}); ov.remove(); document.body.style.overflow=''; if (document.activeElement) document.activeElement.blur(); }
+    document.querySelectorAll('a.render').forEach(function(a){
+      a.addEventListener('click', function(ev){
+        ev.preventDefault();
+        var ov = document.createElement('div');
+        ov.className = 'viewer';
+        ov.innerHTML = '<button type="button">Close ✕</button><iframe allowfullscreen title="4K 360-degree render — drag to rotate, scroll to zoom"></iframe>';
+        ov.querySelector('iframe').src = a.getAttribute('href');
+        ov.querySelector('button').addEventListener('click', function(){ close(ov); });
+        document.body.appendChild(ov);
+        document.body.style.overflow = 'hidden';
+        if (ov.requestFullscreen) ov.requestFullscreen().catch(function(){});
+        var onFs = function(){ if (!document.fullscreenElement && ov.isConnected) { close(ov); } document.removeEventListener('fullscreenchange', onFs); };
+        setTimeout(function(){ document.addEventListener('fullscreenchange', onFs); }, 300);
+        var onKey = function(e){ if (e.key === 'Escape' && ov.isConnected) { close(ov); document.removeEventListener('keydown', onKey); } };
+        document.addEventListener('keydown', onKey);
+      });
+    });
+  })();
+</script>
+</body>
+</html>
