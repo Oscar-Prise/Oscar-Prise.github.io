@@ -1,0 +1,53 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% =============================================================================
+% Academic CV template (Awesome-CV style)
+% Compile with: xelatex cv.tex   (or use Overleaf)
+% Requires: Source Sans 3 + Roboto fonts installed (or use Overleaf)
+% =============================================================================
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Accent color options:
+% awesome-emerald, awesome-skyblue, awesome-red, awesome-pink,
+% awesome-orange, awesome-nephritis, awesome-concrete, awesome-darknight
+\colorlet{awesome}{awesome-red}
+% Custom accent: \definecolor{awesome}{HTML}{3E6D9C}
+
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+% -----------------------------------------------------------------------------
+% YOUR INFO — edit these
+% -----------------------------------------------------------------------------
+\name{Yuexin (Oscar)}{Luo}
+\position{Master's Student, Mechanical Engineering (Control \& Robotics), Carnegie Mellon University}
+\address{Pittsburgh, PA, USA}
+
+\mobile{+1 540-750-5654}
+\email{oluo@andrew.cmu.edu}
+% \homepage{https://your-homepage}
+% \github{your-github}
+% \linkedin{your-linkedin}
+
+\begin{document}
+
+\makecvheader[C]
+
+\makecvfooter
+  {\today}
+  {Yuexin (Oscar) Luo~~~·~~~CV}
+  {\thepage}
+
+\input{sections/summary.tex}
+\input{sections/education.tex}
+% \input{sections/research.tex}  % template in sections/research.tex — uncomment when ready
+\input{sections/robotic-projects.tex}
+\input{sections/work.tex}
+\input{sections/skills.tex}
+\input{sections/honors.tex}
+\input{sections/coursework.tex}
+\input{sections/references.tex}
+
+\end{document}

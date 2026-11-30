@@ -1,0 +1,80 @@
+% -----------------------------------------------------------------------------
+% Research Experience (template) — uncomment to include, then edit the entry.
+% Also uncomment: \input{sections/research.tex} in cv.tex / main.tex
+% -----------------------------------------------------------------------------
+\cvsection{Research Experience}
+%
+% \begin{cventries}
+%
+%   \cventry
+%     {Position Title}
+%     {Lab / Institution}
+%     {City, State, Country}
+%     {Mon.\ YYYY -- Mon.\ YYYY}
+%     {
+%       \begin{cvitems}
+%         \item {Describe your research contribution and methods}
+%         \item {Quantify impact or results where possible}
+%         \item {Note advisor, tools, or publications if relevant}
+%       \end{cvitems}
+%     }
+%
+% \end{cventries}
+
+\begin{cventries}
+
+    % \cventry
+    % {Cr}
+    % {Metamobility Lab, Carneigie Mellon University}
+    % {Pittsburgh, PA, USA}
+    % {Jun.\ 2026 -- Present}
+    % {
+    %   \begin{cvitems}
+    %     \item {Implemented and compared time-based estimation, piecewise and unified phase-variable methods for exoskeleton controller}
+    %     % \item {Implemented and compared time-based estimation, piecewise and unified phase-variable methods for exoskeleton controller}
+    %   \end{cvitems}
+    % }
+    
+    \cventry
+    {Graduate Researcher, Exoskeleton Control \& Sim-to-Real}
+    {Metamobility Lab, Carnegie Mellon University}
+    {Pittsburgh, PA, USA}
+    {Jun.\ 2026 -- Present}
+    {
+      \begin{cvitems}
+        \item {Implemented and compared time-based estimation, piecewise and unified phase-variable gait-phase estimators on a hip exoskeleton across treadmill speed transitions}
+        \item {Diagnosed double-peak torque commands in time-based estimation during speed changes: the rolling-average stride period lagged the true stride period, causing premature phase resets}
+        \item {Selected heel-strike-triggered time-based assistance as the fit-agnostic controller for a fit study, removing feedback from fit-corrupted joint-angle and IMU signals}
+        \item {Designing a study to identify human--exoskeleton fit error from onboard sensors (IMU, encoder) under injected torque, with motion capture as ground truth, to support controller compensation}
+      \end{cvitems}
+    }
+
+    \cventry
+    {Hip Exoskeleton Lead Designer}
+    {Metamobility Lab, Carnegie Mellon University}
+    {Pittsburgh, PA, USA}
+    {Sep.\ 2025 -- Present}
+    {
+      \begin{cvitems}
+        \item {Converted commercial hip exoskeleton to accept custom motors/controllers and implemented delayed-output feedback control, reducing metabolic cost by 1\%}
+        \item {Reverse-engineered the commercial hip exoskeleton, reducing device weight from 4.2kg to 3kg within 3 months}
+        \item {Diagnosed hip-joint motor rocking under high torque to excessive thigh-interface clearance via 26 build-test-analyze iterations in one semester}
+        \item {Designed and manufactured calf-surrounding thigh structures, raising torque capacity before motor rocking from 12 N-m to 17 N-m}
+        \item {Cut required belts and straps by half through the redesigned thigh structure}
+      \end{cvitems}
+    }
+
+    \cventry
+    {Graduate Researcher, Human-Subject Experiments}
+    {Metamobility Lab, Carnegie Mellon University}
+    {Pittsburgh, PA, USA}
+    {Sep.\ 2025 -- Present}
+    {
+      \begin{cvitems}
+        \item {Supported exoskeleton human-subject experiments: Bertec instrumented treadmill, COSMED K5 indirect calorimetry, Vicon motion capture, surface EMG; data collection and processing}
+        \item {Designed and piloted a protocol for outdoor metabolic measurement with portable indirect calorimetry: wrote test plans, piloted the protocol on myself, selected test sites}
+        \item {Mentored 3 undergraduate researchers}
+      \end{cvitems}
+    }
+
+\end{cventries}
