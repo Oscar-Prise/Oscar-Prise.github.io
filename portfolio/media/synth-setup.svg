@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="360pt" height="308.6pt" viewBox="2 16 238 204">
+<title>Treadmill walking with the hip exoskeleton and a respirometer</title>
+<rect x="2" y="16" width="238" height="204" fill="#ffffff"/>
+<g id="panel_a" inkscape:label="panel_a" >
+
+<g id="a_treadmill" inkscape:label="a_treadmill" transform="rotate(-0.0 128.00 193.00)">
+<rect x="38.00" y="186.00" width="180.00" height="14.00" rx="7.0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="1.36" />
+<circle cx="45.00" cy="193.00" r="4.2" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+<circle cx="211.00" cy="193.00" r="4.2" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+</g>
+<text x="128.00" y="216.00" font-family="Georgia, &apos;Times New Roman&apos;, serif" font-size="11.56" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >Treadmill</text>
+<g id="a_participant" inkscape:label="a_participant" transform="translate(30 1) scale(0.8)">
+<g id="a_far_limbs" inkscape:label="a_far_limbs" >
+<path d="M118,100 L104,126 L97,148" fill="none" stroke="#b3b3b3" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M115,150 L107,190 L88,219" fill="none" stroke="#b3b3b3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88,219 L99,229" fill="none" stroke="#b3b3b3" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="a_body" inkscape:label="a_body" >
+<path d="M115,148 L119,98" fill="none" stroke="#c9c9c9" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="123.00" cy="72.00" r="13" fill="#c9c9c9" stroke="none" stroke-width="0.7"/>
+<path d="M115,150 L134,186 L141,224" fill="none" stroke="#c9c9c9" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M141,224 L157,227" fill="none" stroke="#c9c9c9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="a_exoskeleton" inkscape:label="a_exoskeleton" >
+<rect x="89.00" y="112.00" width="15.00" height="28.00" rx="2" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5" />
+<path d="M103,139 L128,141" fill="none" stroke="#1a1a1a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M115,150 L129,176.5" fill="none" stroke="#1a1a1a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M121.5,180.5 L136.5,172.5" fill="none" stroke="#1a1a1a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="115.00" cy="150.00" r="9.5" fill="#1a1a1a" stroke="none" stroke-width="0.7"/>
+<circle cx="115.00" cy="150.00" r="4" fill="#fff" stroke="none" stroke-width="0.7"/>
+</g>
+<g id="a_near_arm" inkscape:label="a_near_arm" >
+<path d="M119,100 L130,126 L146,140" fill="none" stroke="#c9c9c9" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="a_mask" inkscape:label="a_mask" >
+<path d="M133,69 L111,65" fill="none" stroke="#0f8a8a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M133,69 L141,74 L141,82 L132,85 Z" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="141.00" y="75.00" width="11.00" height="6.50" rx="1" fill="#fff" stroke="#0f8a8a" stroke-width="1.2" />
+</g>
+</g>
+<g id="a_respirometer" inkscape:label="a_respirometer" >
+<path d="M151.6,63.6 C170,64 158,38 178,38" fill="none" stroke="#0f8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="178.00" y="22.00" width="52.00" height="32.00" rx="4" fill="#fff" stroke="#0f8a8a" stroke-width="1.2" />
+<rect x="184.00" y="28.00" width="24.00" height="14.00" rx="1.5" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.7" />
+<circle cx="218.00" cy="31.00" r="2.2" fill="#0f8a8a" stroke="none" stroke-width="0.7"/>
+<circle cx="218.00" cy="39.00" r="2.2" fill="#0f8a8a" stroke="none" stroke-width="0.7"/>
+<line x1="184.00" y1="48.00" x2="224.00" y2="48.00" stroke="#0f8a8a" stroke-width="0.9" />
+<text x="204.00" y="70.00" font-family="Georgia, &apos;Times New Roman&apos;, serif" font-size="11.56" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >Respirometer</text>
+
+</g>
+<g id="a_callouts" inkscape:label="a_callouts" >
+<text x="72.00" y="101.00" font-family="Georgia, &apos;Times New Roman&apos;, serif" font-size="11.56" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >Hip</text>
+<text x="72.00" y="116.00" font-family="Georgia, &apos;Times New Roman&apos;, serif" font-size="11.56" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >exoskeleton</text>
+<line x1="75.00" y1="107.00" x2="101.00" y2="107.00" stroke="#1a1a1a" stroke-width="1.36" />
+<circle cx="102.50" cy="107.00" r="1.8" fill="#1a1a1a" stroke="none" stroke-width="0.7"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 513.07 186.75" width="1100" height="400" font-family="Georgia, &apos;Times New Roman&apos;, serif" fill="#1a1a1a">
+<title>Net metabolic rate: zero torque, joint moment, and synthetic controllers</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="0" y="0" font-size="7.93" text-anchor="middle" transform="translate(19.34 88.58) rotate(-90)">Net metabolic rate, <tspan font-style="italic">P</tspan> (W kg<tspan baseline-shift="super" font-size="70%">−1</tspan>)</text>
+<text x="99.73" y="16.80" font-size="7.93" text-anchor="middle">Level, 1.2 m/s</text>
+<rect x="39.35" y="59.85" width="28.50" height="84.98" fill="#3b3b3b" stroke="#1f1f1f" stroke-width="0.56"/>
+<line x1="53.60" y1="49.42" x2="53.60" y2="59.85" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="53.60" y1="59.85" x2="53.60" y2="70.29" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="85.48" y="67.67" width="28.50" height="77.16" fill="#a6a6a6" stroke="#6f6f6f" stroke-width="0.56"/>
+<line x1="99.73" y1="56.83" x2="99.73" y2="67.67" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="99.73" y1="67.67" x2="99.73" y2="78.52" stroke="#0b0b0b" stroke-width="0.70"/>
+<rect x="131.60" y="68.06" width="28.50" height="76.78" fill="#6b8fbd" stroke="#4a6a94" stroke-width="0.56"/>
+<line x1="145.85" y1="56.21" x2="145.85" y2="68.06" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="145.85" y1="68.06" x2="145.85" y2="79.90" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="30.35" y1="31.87" x2="30.35" y2="145.30" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="29.89" y1="144.83" x2="169.10" y2="144.83" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="26.60" y="147.61" font-size="7.93" text-anchor="end">0</text>
+<line x1="30.35" y1="116.71" x2="35.95" y2="116.71" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="26.60" y="119.48" font-size="7.93" text-anchor="end">1</text>
+<line x1="30.35" y1="88.58" x2="35.95" y2="88.58" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="26.60" y="91.36" font-size="7.93" text-anchor="end">2</text>
+<line x1="30.35" y1="60.46" x2="35.95" y2="60.46" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="26.60" y="63.23" font-size="7.93" text-anchor="end">3</text>
+<line x1="30.35" y1="32.33" x2="35.95" y2="32.33" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="26.60" y="35.11" font-size="7.93" text-anchor="end">4</text>
+<line x1="53.60" y1="144.83" x2="53.60" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="99.73" y1="144.83" x2="99.73" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="145.85" y1="144.83" x2="145.85" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="69.35" y1="59.85" x2="83.98" y2="59.85" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="69.35" y1="67.67" x2="83.98" y2="67.67" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="76.66" y1="59.85" x2="76.66" y2="64.67" stroke="#1a1a1a" stroke-width="0.70"/>
+<path d="M76.66 67.67 L75.16 64.67 L78.16 64.67 Z" fill="#1a1a1a"/>
+<text x="76.66" y="57.85" font-size="7.93" text-anchor="middle" font-weight="bold">*</text>
+<text x="76.66" y="49.76" font-size="7.93" text-anchor="middle">reduced</text>
+<text x="76.66" y="40.25" font-size="7.93" text-anchor="middle">9%</text>
+<line x1="115.48" y1="59.85" x2="130.10" y2="59.85" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="115.48" y1="68.06" x2="130.10" y2="68.06" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="122.79" y1="59.85" x2="122.79" y2="65.06" stroke="#1a1a1a" stroke-width="0.70"/>
+<path d="M122.79 68.06 L121.29 65.06 L124.29 65.06 Z" fill="#1a1a1a"/>
+<text x="122.79" y="57.85" font-size="7.93" text-anchor="middle" font-weight="bold">*</text>
+<text x="122.79" y="49.76" font-size="7.93" text-anchor="middle">reduced</text>
+<text x="122.79" y="40.25" font-size="7.93" text-anchor="middle">10%</text>
+<text x="266.98" y="16.80" font-size="7.93" text-anchor="middle">10° incline, 0.8 m/s</text>
+<rect x="206.60" y="59.42" width="28.50" height="85.41" fill="#3b3b3b" stroke="#1f1f1f" stroke-width="0.56"/>
+<line x1="220.85" y1="52.14" x2="220.85" y2="59.42" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="220.85" y1="59.42" x2="220.85" y2="66.71" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="252.73" y="65.80" width="28.50" height="79.03" fill="#a6a6a6" stroke="#6f6f6f" stroke-width="0.56"/>
+<line x1="266.98" y1="58.07" x2="266.98" y2="65.80" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="266.98" y1="65.80" x2="266.98" y2="73.53" stroke="#0b0b0b" stroke-width="0.70"/>
+<rect x="298.85" y="65.42" width="28.50" height="79.41" fill="#6b8fbd" stroke="#4a6a94" stroke-width="0.56"/>
+<line x1="313.10" y1="59.41" x2="313.10" y2="65.42" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="313.10" y1="65.42" x2="313.10" y2="71.44" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="197.60" y1="31.87" x2="197.60" y2="145.30" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="197.14" y1="144.83" x2="336.35" y2="144.83" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="193.85" y="147.61" font-size="7.93" text-anchor="end">0</text>
+<line x1="197.60" y1="122.33" x2="203.20" y2="122.33" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="193.85" y="125.11" font-size="7.93" text-anchor="end">2</text>
+<line x1="197.60" y1="99.83" x2="203.20" y2="99.83" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="193.85" y="102.61" font-size="7.93" text-anchor="end">4</text>
+<line x1="197.60" y1="77.33" x2="203.20" y2="77.33" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="193.85" y="80.11" font-size="7.93" text-anchor="end">6</text>
+<line x1="197.60" y1="54.83" x2="203.20" y2="54.83" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="193.85" y="57.61" font-size="7.93" text-anchor="end">8</text>
+<line x1="197.60" y1="32.33" x2="203.20" y2="32.33" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="193.85" y="35.11" font-size="7.93" text-anchor="end">10</text>
+<line x1="220.85" y1="144.83" x2="220.85" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="266.98" y1="144.83" x2="266.98" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="313.10" y1="144.83" x2="313.10" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="236.60" y1="59.42" x2="251.23" y2="59.42" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="236.60" y1="65.80" x2="251.23" y2="65.80" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="243.91" y1="59.42" x2="243.91" y2="62.80" stroke="#1a1a1a" stroke-width="0.70"/>
+<path d="M243.91 65.80 L242.41 62.80 L245.41 62.80 Z" fill="#1a1a1a"/>
+<text x="243.91" y="57.42" font-size="7.93" text-anchor="middle" font-weight="bold">*</text>
+<text x="243.91" y="49.34" font-size="7.93" text-anchor="middle">reduced</text>
+<text x="243.91" y="39.82" font-size="7.93" text-anchor="middle">7%</text>
+<line x1="282.73" y1="59.42" x2="297.35" y2="59.42" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="282.73" y1="65.42" x2="297.35" y2="65.42" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="290.04" y1="59.42" x2="290.04" y2="62.42" stroke="#1a1a1a" stroke-width="0.70"/>
+<path d="M290.04 65.42 L288.54 62.42 L291.54 62.42 Z" fill="#1a1a1a"/>
+<text x="290.04" y="57.42" font-size="7.93" text-anchor="middle" font-weight="bold">*</text>
+<text x="290.04" y="49.34" font-size="7.93" text-anchor="middle">reduced</text>
+<text x="290.04" y="39.82" font-size="7.93" text-anchor="middle">7%</text>
+<text x="434.23" y="16.80" font-size="7.93" text-anchor="middle">Speed 0.6–1.2 m/s</text>
+<rect x="373.85" y="57.18" width="28.50" height="87.66" fill="#3b3b3b" stroke="#1f1f1f" stroke-width="0.56"/>
+<line x1="388.10" y1="43.32" x2="388.10" y2="57.18" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="388.10" y1="57.18" x2="388.10" y2="71.03" stroke="#ffffff" stroke-width="0.70"/>
+<rect x="419.98" y="64.53" width="28.50" height="80.31" fill="#a6a6a6" stroke="#6f6f6f" stroke-width="0.56"/>
+<line x1="434.23" y1="52.87" x2="434.23" y2="64.53" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="434.23" y1="64.53" x2="434.23" y2="76.18" stroke="#0b0b0b" stroke-width="0.70"/>
+<rect x="466.10" y="64.23" width="28.50" height="80.61" fill="#6b8fbd" stroke="#4a6a94" stroke-width="0.56"/>
+<line x1="480.35" y1="50.12" x2="480.35" y2="64.23" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="480.35" y1="64.23" x2="480.35" y2="78.33" stroke="#0b0b0b" stroke-width="0.70"/>
+<line x1="364.85" y1="31.87" x2="364.85" y2="145.30" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="364.39" y1="144.83" x2="503.60" y2="144.83" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="361.10" y="147.61" font-size="7.93" text-anchor="end">0</text>
+<line x1="364.85" y1="107.33" x2="370.45" y2="107.33" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="361.10" y="110.11" font-size="7.93" text-anchor="end">1</text>
+<line x1="364.85" y1="69.83" x2="370.45" y2="69.83" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="361.10" y="72.61" font-size="7.93" text-anchor="end">2</text>
+<line x1="364.85" y1="32.33" x2="370.45" y2="32.33" stroke="#1a1a1a" stroke-width="0.93"/>
+<text x="361.10" y="35.11" font-size="7.93" text-anchor="end">3</text>
+<line x1="388.10" y1="144.83" x2="388.10" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="434.23" y1="144.83" x2="434.23" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="480.35" y1="144.83" x2="480.35" y2="146.73" stroke="#1a1a1a" stroke-width="0.93"/>
+<line x1="403.85" y1="57.18" x2="418.48" y2="57.18" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="403.85" y1="64.53" x2="418.48" y2="64.53" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="411.16" y1="57.18" x2="411.16" y2="61.53" stroke="#1a1a1a" stroke-width="0.70"/>
+<path d="M411.16 64.53 L409.66 61.53 L412.66 61.53 Z" fill="#1a1a1a"/>
+<text x="411.16" y="55.18" font-size="7.93" text-anchor="middle" font-weight="bold">*</text>
+<text x="411.16" y="47.09" font-size="7.93" text-anchor="middle">reduced</text>
+<text x="411.16" y="37.57" font-size="7.93" text-anchor="middle">8%</text>
+<line x1="449.98" y1="57.18" x2="464.60" y2="57.18" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="449.98" y1="64.23" x2="464.60" y2="64.23" stroke="#1a1a1a" stroke-width="0.70"/>
+<line x1="457.29" y1="57.18" x2="457.29" y2="61.23" stroke="#1a1a1a" stroke-width="0.70"/>
+<path d="M457.29 64.23 L455.79 61.23 L458.79 61.23 Z" fill="#1a1a1a"/>
+<text x="457.29" y="55.18" font-size="7.93" text-anchor="middle" font-weight="bold">*</text>
+<text x="457.29" y="47.09" font-size="7.93" text-anchor="middle">reduced</text>
+<text x="457.29" y="37.57" font-size="7.93" text-anchor="middle">8%</text>
+<rect x="167.06" y="159.25" width="9" height="6.75" fill="#3b3b3b" stroke="#1f1f1f" stroke-width="0.56"/>
+<text x="180.06" y="166.00" font-size="7.93" text-anchor="start">Zero torque</text>
+<rect x="237.42" y="159.25" width="9" height="6.75" fill="#a6a6a6" stroke="#6f6f6f" stroke-width="0.56"/>
+<text x="250.42" y="166.00" font-size="7.93" text-anchor="start">Joint moment</text>
+<rect x="311.90" y="159.25" width="9" height="6.75" fill="#6b8fbd" stroke="#4a6a94" stroke-width="0.56"/>
+<text x="324.90" y="166.00" font-size="7.93" text-anchor="start">Synthetic</text>
+<text x="256.54" y="177.52" font-size="7.93" text-anchor="middle">Paired t-tests, Bonferroni-corrected: <tspan font-weight="bold">*</tspan> <tspan font-style="italic">p</tspan> &lt; 0.05</text>
+</svg>

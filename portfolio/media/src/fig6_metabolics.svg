@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="7.160in" height="2.896in" viewBox="0 0 687.36 278.0">
+<title>Fig. 6 Metabolics</title>
+<rect id="background" width="687.36" height="278.0" fill="#ffffff"/>
+<g id="panel_LG" transform="translate(46.00,0)">
+<text x="92.50" y="14.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="10.2" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >Level, 1.2 m/s</text>
+<line x1="82.50" y1="34.00" x2="102.50" y2="34.00" stroke="#1a1a1a" stroke-width="0.9" />
+<g id="LG_axes">
+<line x1="0.00" y1="72.00" x2="0.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="0.00" y1="222.00" x2="185.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="-2.50" y1="222.00" x2="0.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="225.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0</text>
+<line x1="-2.50" y1="184.50" x2="0.00" y2="184.50" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="187.70" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >1</text>
+<line x1="-2.50" y1="147.00" x2="0.00" y2="147.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="150.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >2</text>
+<line x1="-2.50" y1="109.50" x2="0.00" y2="109.50" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="112.70" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >3</text>
+<line x1="-2.50" y1="72.00" x2="0.00" y2="72.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="75.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >4</text>
+<line x1="31.00" y1="222.00" x2="31.00" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="92.50" y1="222.00" x2="92.50" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="154.00" y1="222.00" x2="154.00" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+</g>
+<g id="LG_bars">
+<rect id="LG_ExoOff_bar" x="12.00" y="108.69" width="38.0" height="113.31" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect id="LG_Biotq_bar" x="73.50" y="119.12" width="38.0" height="102.88" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect id="LG_Synth_bar" x="135.00" y="119.63" width="38.0" height="102.37" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.8"/>
+</g>
+<g id="LG_sd">
+<line x1="31.00" y1="122.60" x2="31.00" y2="94.77" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="27.00" y1="94.77" x2="35.00" y2="94.77" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="27.00" y1="122.60" x2="35.00" y2="122.60" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="92.50" y1="133.58" x2="92.50" y2="104.66" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="88.50" y1="104.66" x2="96.50" y2="104.66" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="88.50" y1="133.58" x2="96.50" y2="133.58" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="154.00" y1="135.42" x2="154.00" y2="103.83" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="150.00" y1="103.83" x2="158.00" y2="103.83" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="150.00" y1="135.42" x2="158.00" y2="135.42" stroke="#1a1a1a" stroke-width="0.9" />
+</g>
+<g id="LG_pct">
+<path d="M92.50,203.00 L88.70,198.50 L96.30,198.50 Z" fill="#0f8a8a"/>
+<rect x="91.75" y="192.50" width="1.5" height="6.00" fill="#0f8a8a"/>
+<text x="92.50" y="217.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.0" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0f8a8a" >9%</text>
+<path d="M154.00,203.00 L150.20,198.50 L157.80,198.50 Z" fill="#0f8a8a"/>
+<rect x="153.25" y="192.50" width="1.5" height="6.00" fill="#0f8a8a"/>
+<text x="154.00" y="217.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.0" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0f8a8a" >10%</text>
+</g>
+<g id="LG_stats">
+<path d="M36.00,65.00 L36.00,62.00 L87.50,62.00 L87.50,65.00" fill="none" stroke="#1a1a1a" stroke-width="0.7"/>
+<text x="61.75" y="64.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >*</text>
+<path d="M31.00,48.00 L31.00,45.00 L154.00,45.00 L154.00,48.00" fill="none" stroke="#1a1a1a" stroke-width="0.7"/>
+<text x="92.50" y="47.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >*</text>
+</g>
+</g>
+<g id="panel_RA" transform="translate(269.00,0)">
+<text x="92.50" y="14.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="10.2" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >10° incline, 0.8 m/s</text>
+<path d="M82.50,34.00 L102.50,34.00 L102.50,30.47 Z" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="0.7" stroke-linejoin="round"/>
+<g id="RA_axes">
+<line x1="0.00" y1="72.00" x2="0.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="0.00" y1="222.00" x2="185.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="-2.50" y1="222.00" x2="0.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="225.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0</text>
+<line x1="-2.50" y1="192.00" x2="0.00" y2="192.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="195.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >2</text>
+<line x1="-2.50" y1="162.00" x2="0.00" y2="162.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="165.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >4</text>
+<line x1="-2.50" y1="132.00" x2="0.00" y2="132.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="135.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >6</text>
+<line x1="-2.50" y1="102.00" x2="0.00" y2="102.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="105.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >8</text>
+<line x1="-2.50" y1="72.00" x2="0.00" y2="72.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="75.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >10</text>
+<line x1="31.00" y1="222.00" x2="31.00" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="92.50" y1="222.00" x2="92.50" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="154.00" y1="222.00" x2="154.00" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+</g>
+<g id="RA_bars">
+<rect id="RA_ExoOff_bar" x="12.00" y="108.12" width="38.0" height="113.88" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect id="RA_Biotq_bar" x="73.50" y="116.62" width="38.0" height="105.38" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect id="RA_Synth_bar" x="135.00" y="116.12" width="38.0" height="105.88" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.8"/>
+</g>
+<g id="RA_sd">
+<line x1="31.00" y1="117.84" x2="31.00" y2="98.41" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="27.00" y1="98.41" x2="35.00" y2="98.41" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="27.00" y1="117.84" x2="35.00" y2="117.84" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="92.50" y1="126.93" x2="92.50" y2="106.31" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="88.50" y1="106.31" x2="96.50" y2="106.31" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="88.50" y1="126.93" x2="96.50" y2="126.93" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="154.00" y1="124.14" x2="154.00" y2="108.09" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="150.00" y1="108.09" x2="158.00" y2="108.09" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="150.00" y1="124.14" x2="158.00" y2="124.14" stroke="#1a1a1a" stroke-width="0.9" />
+</g>
+<g id="RA_pct">
+<path d="M92.50,203.00 L88.70,198.50 L96.30,198.50 Z" fill="#0f8a8a"/>
+<rect x="91.75" y="192.50" width="1.5" height="6.00" fill="#0f8a8a"/>
+<text x="92.50" y="217.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.0" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0f8a8a" >7%</text>
+<path d="M154.00,203.00 L150.20,198.50 L157.80,198.50 Z" fill="#0f8a8a"/>
+<rect x="153.25" y="192.50" width="1.5" height="6.00" fill="#0f8a8a"/>
+<text x="154.00" y="217.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.0" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0f8a8a" >7%</text>
+</g>
+<g id="RA_stats">
+<path d="M36.00,65.00 L36.00,62.00 L87.50,62.00 L87.50,65.00" fill="none" stroke="#1a1a1a" stroke-width="0.7"/>
+<text x="61.75" y="64.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >*</text>
+<path d="M31.00,48.00 L31.00,45.00 L154.00,45.00 L154.00,48.00" fill="none" stroke="#1a1a1a" stroke-width="0.7"/>
+<text x="92.50" y="47.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >*</text>
+</g>
+</g>
+<g id="panel_Triangle" transform="translate(492.00,0)">
+<text x="92.50" y="14.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="10.2" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >Speed 0.6–1.2 m/s</text>
+<path d="M80.50,34.00 L86.50,28.00 L92.50,34.00 L98.50,28.00 L104.50,34.00" fill="none" stroke="#1a1a1a" stroke-width="0.9" stroke-linejoin="round"/>
+<g id="Triangle_axes">
+<line x1="0.00" y1="72.00" x2="0.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="0.00" y1="222.00" x2="185.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="-2.50" y1="222.00" x2="0.00" y2="222.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="225.20" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0</text>
+<line x1="-2.50" y1="179.14" x2="0.00" y2="179.14" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="182.34" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >1</text>
+<line x1="-2.50" y1="136.29" x2="0.00" y2="136.29" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="139.49" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >2</text>
+<line x1="-2.50" y1="93.43" x2="0.00" y2="93.43" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="-5.00" y="96.63" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >3</text>
+<line x1="31.00" y1="222.00" x2="31.00" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="92.50" y1="222.00" x2="92.50" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="154.00" y1="222.00" x2="154.00" y2="224.50" stroke="#1a1a1a" stroke-width="0.7" />
+</g>
+<g id="Triangle_bars">
+<rect id="Triangle_ExoOff_bar" x="12.00" y="121.82" width="38.0" height="100.18" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect id="Triangle_Biotq_bar" x="73.50" y="130.22" width="38.0" height="91.78" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.8"/>
+<rect id="Triangle_Synth_bar" x="135.00" y="129.88" width="38.0" height="92.12" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.8"/>
+</g>
+<g id="Triangle_sd">
+<line x1="31.00" y1="137.66" x2="31.00" y2="105.99" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="27.00" y1="105.99" x2="35.00" y2="105.99" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="27.00" y1="137.66" x2="35.00" y2="137.66" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="92.50" y1="143.54" x2="92.50" y2="116.90" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="88.50" y1="116.90" x2="96.50" y2="116.90" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="88.50" y1="143.54" x2="96.50" y2="143.54" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="154.00" y1="146.00" x2="154.00" y2="113.76" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="150.00" y1="113.76" x2="158.00" y2="113.76" stroke="#1a1a1a" stroke-width="0.9" />
+<line x1="150.00" y1="146.00" x2="158.00" y2="146.00" stroke="#1a1a1a" stroke-width="0.9" />
+</g>
+<g id="Triangle_pct">
+<path d="M92.50,203.00 L88.70,198.50 L96.30,198.50 Z" fill="#0f8a8a"/>
+<rect x="91.75" y="192.50" width="1.5" height="6.00" fill="#0f8a8a"/>
+<text x="92.50" y="217.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.0" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0f8a8a" >8%</text>
+<path d="M154.00,203.00 L150.20,198.50 L157.80,198.50 Z" fill="#0f8a8a"/>
+<rect x="153.25" y="192.50" width="1.5" height="6.00" fill="#0f8a8a"/>
+<text x="154.00" y="217.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.0" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0f8a8a" >8%</text>
+</g>
+<g id="Triangle_stats">
+<path d="M36.00,65.00 L36.00,62.00 L87.50,62.00 L87.50,65.00" fill="none" stroke="#1a1a1a" stroke-width="0.7"/>
+<text x="61.75" y="64.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >*</text>
+<path d="M31.00,48.00 L31.00,45.00 L154.00,45.00 L154.00,48.00" fill="none" stroke="#1a1a1a" stroke-width="0.7"/>
+<text x="92.50" y="47.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >*</text>
+</g>
+</g>
+<text transform="translate(10,147.0) rotate(-90)" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.8" text-anchor="middle" fill="#1a1a1a">Net metabolic rate, P (W kg⁻¹)</text>
+<g id="legend">
+<rect x="108.0" y="242.0" width="12" height="9" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="125.00" y="250.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Zero torque</text>
+<rect x="204.2" y="242.0" width="12" height="9" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="221.20" y="250.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Joint moment</text>
+<rect x="305.6" y="242.0" width="12" height="9" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.8"/>
+<text x="322.60" y="250.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Synthetic</text>
+<text x="391.40" y="250.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Bars: mean ± SD</text>
+</g>
+<g id="significance_key">
+<text x="361.5" y="267.0" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.8" text-anchor="middle" fill="#1a1a1a"><tspan>Paired t-tests, Bonferroni-corrected:</tspan><tspan dx="12" font-weight="bold" font-size="11.5">*</tspan><tspan dx="3" font-style="italic">p</tspan><tspan> &lt; 0.05</tspan></text>
+</g>
+</svg>

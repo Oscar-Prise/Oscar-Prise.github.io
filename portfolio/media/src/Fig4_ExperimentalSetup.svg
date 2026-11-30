@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="7.16in" height="3.708in" viewBox="0 0 687.36 356.0" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Experimental setup and protocol</title>
+<rect id="background" width="687.36" height="356.0" fill="#ffffff"/>
+<g id="panel_a" inkscape:label="panel_a" >
+<text x="4.00" y="14.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a" >a</text>
+<g id="a_treadmill" inkscape:label="a_treadmill" transform="rotate(-0.0 128.00 193.00)">
+<rect x="38.00" y="186.00" width="180.00" height="14.00" rx="7.0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.8" />
+<circle cx="45.00" cy="193.00" r="4.2" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+<circle cx="211.00" cy="193.00" r="4.2" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+</g>
+<text x="128.00" y="214.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#8a8a8a" >Treadmill: speed and incline set per condition</text>
+<g id="a_participant" inkscape:label="a_participant" transform="translate(30 1) scale(0.8)">
+<g id="a_far_limbs" inkscape:label="a_far_limbs" >
+<path d="M118,100 L104,126 L97,148" fill="none" stroke="#b3b3b3" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M115,150 L107,190 L88,219" fill="none" stroke="#b3b3b3" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M88,219 L99,229" fill="none" stroke="#b3b3b3" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="a_body" inkscape:label="a_body" >
+<path d="M115,148 L119,98" fill="none" stroke="#c9c9c9" stroke-width="24" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="123.00" cy="72.00" r="13" fill="#c9c9c9" stroke="none" stroke-width="0.7"/>
+<path d="M115,150 L134,186 L141,224" fill="none" stroke="#c9c9c9" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M141,224 L157,227" fill="none" stroke="#c9c9c9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="a_exoskeleton" inkscape:label="a_exoskeleton" >
+<rect x="89.00" y="112.00" width="15.00" height="28.00" rx="2" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0.5" />
+<path d="M103,139 L128,141" fill="none" stroke="#1a1a1a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M115,150 L129,176.5" fill="none" stroke="#1a1a1a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M121.5,180.5 L136.5,172.5" fill="none" stroke="#1a1a1a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="115.00" cy="150.00" r="9.5" fill="#1a1a1a" stroke="none" stroke-width="0.7"/>
+<circle cx="115.00" cy="150.00" r="4" fill="#fff" stroke="none" stroke-width="0.7"/>
+</g>
+<g id="a_near_arm" inkscape:label="a_near_arm" >
+<path d="M119,100 L130,126 L146,140" fill="none" stroke="#c9c9c9" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="a_mask" inkscape:label="a_mask" >
+<path d="M133,69 L111,65" fill="none" stroke="#0f8a8a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M133,69 L141,74 L141,82 L132,85 Z" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="141.00" y="75.00" width="11.00" height="6.50" rx="1" fill="#fff" stroke="#0f8a8a" stroke-width="1.2" />
+</g>
+</g>
+<g id="a_respirometer" inkscape:label="a_respirometer" >
+<path d="M151.6,63.6 C170,64 158,38 178,38" fill="none" stroke="#0f8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="178.00" y="22.00" width="52.00" height="32.00" rx="4" fill="#fff" stroke="#0f8a8a" stroke-width="1.2" />
+<rect x="184.00" y="28.00" width="24.00" height="14.00" rx="1.5" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.7" />
+<circle cx="218.00" cy="31.00" r="2.2" fill="#0f8a8a" stroke="none" stroke-width="0.7"/>
+<circle cx="218.00" cy="39.00" r="2.2" fill="#0f8a8a" stroke="none" stroke-width="0.7"/>
+<line x1="184.00" y1="48.00" x2="224.00" y2="48.00" stroke="#0f8a8a" stroke-width="0.9" />
+<text x="204.00" y="67.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >Respirometer</text>
+<text x="204.00" y="78.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#8a8a8a" >O₂ and CO₂ exchange</text>
+</g>
+<g id="a_callouts" inkscape:label="a_callouts" >
+<text x="72.00" y="104.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >Hip</text>
+<text x="72.00" y="115.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >exoskeleton</text>
+<line x1="75.00" y1="107.00" x2="101.00" y2="107.00" stroke="#1a1a1a" stroke-width="0.7" />
+<circle cx="102.50" cy="107.00" r="1.8" fill="#1a1a1a" stroke="none" stroke-width="0.7"/>
+</g>
+</g>
+<g id="panel_b" inkscape:label="panel_b" >
+<text x="246.00" y="14.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a" >b</text>
+<g id="b_row_level" inkscape:label="b_row_level" >
+<line x1="252.00" y1="44.00" x2="272.00" y2="44.00" stroke="#1a1a1a" stroke-width="0.9" />
+<text x="280.00" y="43.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a" >Level, 1.2 m/s</text>
+<text x="280.00" y="54.50" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >steady speed</text>
+<line x1="368.00" y1="54.00" x2="428.00" y2="54.00" stroke="#8a8a8a" stroke-width="0.6" stroke-dasharray="2 2"/>
+<g id="b_treadmill_level" inkscape:label="b_treadmill_level" transform="rotate(-0.0 398.00 49.00)">
+<rect x="368.00" y="45.00" width="60.00" height="8.00" rx="4.0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.8" />
+<circle cx="372.00" cy="49.00" r="2.4" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+<circle cx="424.00" cy="49.00" r="2.4" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+</g>
+<text x="434.00" y="57.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >0°</text>
+<g id="b_plot_level" inkscape:label="b_plot_level" >
+<line x1="480.00" y1="28.00" x2="480.00" y2="62.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="480.00" y1="62.00" x2="566.00" y2="62.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="477.00" y1="55.20" x2="480.00" y2="55.20" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="475.00" y="58.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0.6</text>
+<line x1="480.00" y1="55.20" x2="566.00" y2="55.20" stroke="#d0d0d0" stroke-width="0.5" stroke-dasharray="1.5 2"/>
+<line x1="477.00" y1="34.80" x2="480.00" y2="34.80" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="475.00" y="37.60" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >1.2</text>
+<line x1="480.00" y1="34.80" x2="566.00" y2="34.80" stroke="#d0d0d0" stroke-width="0.5" stroke-dasharray="1.5 2"/>
+<path d="M480.00,34.80 L566.00,34.80" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" id="b_speed_level"/>
+<line x1="480.00" y1="62.00" x2="480.00" y2="65.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="523.00" y1="62.00" x2="523.00" y2="65.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="566.00" y1="62.00" x2="566.00" y2="65.00" stroke="#1a1a1a" stroke-width="0.7" />
+</g>
+<g id="b_torque_level" inkscape:label="b_torque_level" >
+<line x1="620.00" y1="48.97" x2="680.00" y2="48.97" stroke="#8a8a8a" stroke-width="0.5" />
+<path id="b_torque_level_JM_band" d="M620.00,40.28 L620.60,39.80 L621.20,39.42 L621.80,39.09 L622.40,38.77 L623.00,38.44 L623.60,38.14 L624.20,37.81 L624.80,37.48 L625.40,37.15 L626.00,36.79 L626.60,36.37 L627.20,35.86 L627.80,35.22 L628.40,34.59 L629.00,33.96 L629.60,33.51 L630.20,33.23 L630.80,33.09 L631.40,33.08 L632.00,33.20 L632.60,33.48 L633.20,33.91 L633.80,34.48 L634.40,35.17 L635.00,35.95 L635.60,36.73 L636.20,37.54 L636.80,38.27 L637.40,39.01 L638.00,39.63 L638.60,40.18 L639.20,40.66 L639.80,41.06 L640.40,41.47 L641.00,41.88 L641.60,42.25 L642.20,42.56 L642.80,42.88 L643.40,43.19 L644.00,43.51 L644.60,43.88 L645.20,44.25 L645.80,44.66 L646.40,45.11 L647.00,45.56 L647.60,46.04 L648.20,46.56 L648.80,47.07 L649.40,47.64 L650.00,48.27 L650.60,48.90 L651.20,49.60 L651.80,50.33 L652.40,51.06 L653.00,51.78 L653.60,52.51 L654.20,53.16 L654.80,53.75 L655.40,54.27 L656.00,54.70 L656.60,55.05 L657.20,55.33 L657.80,55.54 L658.40,55.69 L659.00,55.77 L659.60,55.80 L660.20,55.74 L660.80,55.60 L661.40,55.41 L662.00,55.20 L662.60,54.99 L663.20,54.84 L663.80,54.72 L664.40,54.59 L665.00,54.46 L665.60,54.27 L666.20,54.02 L666.80,53.77 L667.40,53.46 L668.00,53.10 L668.60,52.74 L669.20,52.34 L669.80,51.93 L670.40,51.52 L671.00,51.11 L671.60,50.67 L672.20,50.19 L672.80,49.70 L673.40,49.19 L674.00,48.61 L674.60,48.03 L675.20,47.33 L675.80,46.51 L676.40,45.57 L677.00,44.56 L677.60,43.56 L678.20,42.55 L678.80,41.67 L679.40,40.91 L680.00,40.28 L680.00,42.83 L679.40,43.45 L678.80,44.20 L678.20,45.07 L677.60,46.01 L677.00,46.91 L676.40,47.82 L675.80,48.61 L675.20,49.28 L674.60,49.85 L674.00,50.34 L673.40,50.82 L672.80,51.26 L672.20,51.65 L671.60,52.04 L671.00,52.42 L670.40,52.81 L669.80,53.20 L669.20,53.58 L668.60,53.95 L668.00,54.27 L667.40,54.59 L666.80,54.86 L666.20,55.09 L665.60,55.32 L665.00,55.50 L664.40,55.63 L663.80,55.76 L663.20,55.91 L662.60,56.12 L662.00,56.33 L661.40,56.60 L660.80,56.84 L660.20,57.09 L659.60,57.28 L659.00,57.42 L658.40,57.49 L657.80,57.49 L657.20,57.42 L656.60,57.26 L656.00,56.99 L655.40,56.62 L654.80,56.14 L654.20,55.55 L653.60,54.97 L653.00,54.29 L652.40,53.53 L651.80,52.76 L651.20,51.99 L650.60,51.23 L650.00,50.46 L649.40,49.75 L648.80,49.11 L648.20,48.48 L647.60,47.93 L647.00,47.45 L646.40,46.97 L645.80,46.53 L645.20,46.15 L644.60,45.78 L644.00,45.46 L643.40,45.23 L642.80,44.99 L642.20,44.77 L641.60,44.50 L641.00,44.24 L640.40,43.91 L639.80,43.53 L639.20,43.16 L638.60,42.72 L638.00,42.21 L637.40,41.61 L636.80,40.91 L636.20,40.12 L635.60,39.27 L635.00,38.42 L634.40,37.59 L633.80,36.84 L633.20,36.24 L632.60,35.78 L632.00,35.50 L631.40,35.40 L630.80,35.48 L630.20,35.74 L629.60,36.17 L629.00,36.78 L628.40,37.45 L627.80,38.12 L627.20,38.79 L626.60,39.33 L626.00,39.74 L625.40,40.08 L624.80,40.35 L624.20,40.62 L623.60,40.89 L623.00,41.14 L622.40,41.43 L621.80,41.72 L621.20,42.00 L620.60,42.36 L620.00,42.83 Z" fill="#a9a9a9" fill-opacity="0.55" stroke="none"/>
+<path id="b_torque_level_SY_band" d="M620.00,37.65 L620.60,37.37 L621.20,37.18 L621.80,36.88 L622.40,36.38 L623.00,35.59 L623.60,34.58 L624.20,33.78 L624.80,33.29 L625.40,32.92 L626.00,32.56 L626.60,32.33 L627.20,32.09 L627.80,31.54 L628.40,30.48 L629.00,29.43 L629.60,28.93 L630.20,29.17 L630.80,29.98 L631.40,31.08 L632.00,32.17 L632.60,33.27 L633.20,34.25 L633.80,35.08 L634.40,35.73 L635.00,36.29 L635.60,36.83 L636.20,37.38 L636.80,37.94 L637.40,38.49 L638.00,38.93 L638.60,39.47 L639.20,40.01 L639.80,40.63 L640.40,41.39 L641.00,42.37 L641.60,43.39 L642.20,44.30 L642.80,45.05 L643.40,45.61 L644.00,46.04 L644.60,46.47 L645.20,46.80 L645.80,47.14 L646.40,47.48 L647.00,47.89 L647.60,48.52 L648.20,49.48 L648.80,50.80 L649.40,52.29 L650.00,53.71 L650.60,54.90 L651.20,55.87 L651.80,56.83 L652.40,57.75 L653.00,58.58 L653.60,59.30 L654.20,59.98 L654.80,60.67 L655.40,61.23 L656.00,61.67 L656.60,62.12 L657.20,62.56 L657.80,63.01 L658.40,63.45 L659.00,63.79 L659.60,63.92 L660.20,63.89 L660.80,63.59 L661.40,62.96 L662.00,62.15 L662.60,61.35 L663.20,60.54 L663.80,59.89 L664.40,59.33 L665.00,58.78 L665.60,58.23 L666.20,57.53 L666.80,56.76 L667.40,55.99 L668.00,55.16 L668.60,54.25 L669.20,53.33 L669.80,52.36 L670.40,51.43 L671.00,50.65 L671.60,50.09 L672.20,49.67 L672.80,49.25 L673.40,48.83 L674.00,48.41 L674.60,47.86 L675.20,47.18 L675.80,46.32 L676.40,45.26 L677.00,43.95 L677.60,42.38 L678.20,40.81 L678.80,39.24 L679.40,38.23 L680.00,37.65 L680.00,40.11 L679.40,41.24 L678.80,42.83 L678.20,44.43 L677.60,45.90 L677.00,46.98 L676.40,47.81 L675.80,48.49 L675.20,49.07 L674.60,49.47 L674.00,49.87 L673.40,50.27 L672.80,50.67 L672.20,51.10 L671.60,51.64 L671.00,52.38 L670.40,53.35 L669.80,54.37 L669.20,55.28 L668.60,56.20 L668.00,57.00 L667.40,57.72 L666.80,58.45 L666.20,59.18 L665.60,59.80 L665.00,60.33 L664.40,60.88 L663.80,61.52 L663.20,62.28 L662.60,63.15 L662.00,64.03 L661.40,64.82 L660.80,65.36 L660.20,65.58 L659.60,65.59 L659.00,65.48 L658.40,65.20 L657.80,64.81 L657.20,64.38 L656.60,64.04 L656.00,63.70 L655.40,63.36 L654.80,62.94 L654.20,62.34 L653.60,61.66 L653.00,60.97 L652.40,60.28 L651.80,59.46 L651.20,58.59 L650.60,57.71 L650.00,56.72 L649.40,55.56 L648.80,54.17 L648.20,52.63 L647.60,51.18 L647.00,49.99 L646.40,49.07 L645.80,48.40 L645.20,47.92 L644.60,47.54 L644.00,47.16 L643.40,46.78 L642.80,46.35 L642.20,45.82 L641.60,45.11 L641.00,44.26 L640.40,43.36 L639.80,42.63 L639.20,42.08 L638.60,41.53 L638.00,40.98 L637.40,40.43 L636.80,39.91 L636.20,39.43 L635.60,38.95 L635.00,38.62 L634.40,38.40 L633.80,38.12 L633.20,37.60 L632.60,36.83 L632.00,35.89 L631.40,34.94 L630.80,34.00 L630.20,33.33 L629.60,33.22 L629.00,33.78 L628.40,34.68 L627.80,35.44 L627.20,35.84 L626.60,35.88 L626.00,35.82 L625.40,35.72 L624.80,35.79 L624.20,36.29 L623.60,37.19 L623.00,38.03 L622.40,38.62 L621.80,38.96 L621.20,39.19 L620.60,39.50 L620.00,40.16 Z" fill="#9ad0d0" fill-opacity="0.55" stroke="none"/>
+<path d="M620.00,41.56 L620.60,41.08 L621.20,40.71 L621.80,40.41 L622.40,40.10 L623.00,39.79 L623.60,39.52 L624.20,39.22 L624.80,38.91 L625.40,38.61 L626.00,38.27 L626.60,37.85 L627.20,37.33 L627.80,36.67 L628.40,36.02 L629.00,35.37 L629.60,34.84 L630.20,34.48 L630.80,34.29 L631.40,34.24 L632.00,34.35 L632.60,34.63 L633.20,35.08 L633.80,35.66 L634.40,36.38 L635.00,37.18 L635.60,37.99 L636.20,38.80 L636.80,39.61 L637.40,40.31 L638.00,40.92 L638.60,41.45 L639.20,41.88 L639.80,42.31 L640.40,42.70 L641.00,43.04 L641.60,43.38 L642.20,43.67 L642.80,43.95 L643.40,44.21 L644.00,44.49 L644.60,44.82 L645.20,45.21 L645.80,45.60 L646.40,46.04 L647.00,46.51 L647.60,46.99 L648.20,47.51 L648.80,48.10 L649.40,48.69 L650.00,49.36 L650.60,50.08 L651.20,50.81 L651.80,51.57 L652.40,52.31 L653.00,53.05 L653.60,53.74 L654.20,54.34 L654.80,54.95 L655.40,55.44 L656.00,55.85 L656.60,56.15 L657.20,56.38 L657.80,56.52 L658.40,56.59 L659.00,56.59 L659.60,56.54 L660.20,56.42 L660.80,56.21 L661.40,56.00 L662.00,55.76 L662.60,55.57 L663.20,55.38 L663.80,55.25 L664.40,55.11 L665.00,54.98 L665.60,54.79 L666.20,54.55 L666.80,54.32 L667.40,54.03 L668.00,53.69 L668.60,53.35 L669.20,52.96 L669.80,52.57 L670.40,52.17 L671.00,51.77 L671.60,51.38 L672.20,50.94 L672.80,50.48 L673.40,50.01 L674.00,49.50 L674.60,48.94 L675.20,48.30 L675.80,47.56 L676.40,46.69 L677.00,45.76 L677.60,44.82 L678.20,43.88 L678.80,42.94 L679.40,42.18 L680.00,41.55" fill="none" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" id="b_torque_level_JM_mean"/>
+<path d="M620.00,38.90 L620.60,38.43 L621.20,38.18 L621.80,37.92 L622.40,37.50 L623.00,36.81 L623.60,35.89 L624.20,35.04 L624.80,34.54 L625.40,34.31 L626.00,34.19 L626.60,34.08 L627.20,33.96 L627.80,33.49 L628.40,32.60 L629.00,31.61 L629.60,31.08 L630.20,31.25 L630.80,31.99 L631.40,33.02 L632.00,34.03 L632.60,35.05 L633.20,35.92 L633.80,36.60 L634.40,37.07 L635.00,37.48 L635.60,37.89 L636.20,38.39 L636.80,38.92 L637.40,39.45 L638.00,39.97 L638.60,40.50 L639.20,41.04 L639.80,41.63 L640.40,42.38 L641.00,43.32 L641.60,44.25 L642.20,45.06 L642.80,45.70 L643.40,46.20 L644.00,46.60 L644.60,47.00 L645.20,47.36 L645.80,47.77 L646.40,48.28 L647.00,48.94 L647.60,49.85 L648.20,51.05 L648.80,52.48 L649.40,53.93 L650.00,55.22 L650.60,56.31 L651.20,57.25 L651.80,58.13 L652.40,59.01 L653.00,59.78 L653.60,60.48 L654.20,61.17 L654.80,61.80 L655.40,62.29 L656.00,62.69 L656.60,63.06 L657.20,63.44 L657.80,63.89 L658.40,64.33 L659.00,64.64 L659.60,64.76 L660.20,64.73 L660.80,64.47 L661.40,63.89 L662.00,63.10 L662.60,62.30 L663.20,61.50 L663.80,60.70 L664.40,60.11 L665.00,59.56 L665.60,59.01 L666.20,58.36 L666.80,57.61 L667.40,56.87 L668.00,56.08 L668.60,55.20 L669.20,54.32 L669.80,53.36 L670.40,52.39 L671.00,51.52 L671.60,50.87 L672.20,50.39 L672.80,49.96 L673.40,49.54 L674.00,49.12 L674.60,48.70 L675.20,48.12 L675.80,47.41 L676.40,46.54 L677.00,45.47 L677.60,44.14 L678.20,42.57 L678.80,41.01 L679.40,39.73 L680.00,38.88" fill="none" stroke="#0f8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" id="b_torque_level_SY_mean"/>
+<line x1="620.00" y1="22.00" x2="620.00" y2="68.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="620.00" y1="68.00" x2="680.00" y2="68.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="617.00" y1="64.83" x2="620.00" y2="64.83" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="615.00" y="67.63" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >−0.1</text>
+<line x1="617.00" y1="48.97" x2="620.00" y2="48.97" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="615.00" y="51.77" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0</text>
+<line x1="617.00" y1="33.10" x2="620.00" y2="33.10" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="615.00" y="35.90" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0.1</text>
+<line x1="620.00" y1="68.00" x2="620.00" y2="71.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="650.00" y1="68.00" x2="650.00" y2="71.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="680.00" y1="68.00" x2="680.00" y2="71.00" stroke="#1a1a1a" stroke-width="0.7" />
+</g>
+</g>
+<g id="b_row_incline" inkscape:label="b_row_incline" >
+<path d="M252.00,107.00 L272.00,107.00 L272.00,103.47 Z" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+<text x="280.00" y="103.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a" >10° incline, 0.8 m/s</text>
+<text x="280.00" y="114.50" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >steady speed</text>
+<line x1="368.00" y1="114.00" x2="428.00" y2="114.00" stroke="#8a8a8a" stroke-width="0.6" stroke-dasharray="2 2"/>
+<g id="b_treadmill_incline" inkscape:label="b_treadmill_incline" transform="rotate(-10.0 398.00 103.79)">
+<rect x="368.00" y="99.79" width="60.00" height="8.00" rx="4.0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.8" />
+<circle cx="372.00" cy="103.79" r="2.4" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+<circle cx="424.00" cy="103.79" r="2.4" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+</g>
+<text x="434.00" y="117.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >10°</text>
+<g id="b_plot_incline" inkscape:label="b_plot_incline" >
+<line x1="480.00" y1="88.00" x2="480.00" y2="122.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="480.00" y1="122.00" x2="566.00" y2="122.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="477.00" y1="115.20" x2="480.00" y2="115.20" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="475.00" y="118.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0.6</text>
+<line x1="480.00" y1="115.20" x2="566.00" y2="115.20" stroke="#d0d0d0" stroke-width="0.5" stroke-dasharray="1.5 2"/>
+<line x1="477.00" y1="94.80" x2="480.00" y2="94.80" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="475.00" y="97.60" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >1.2</text>
+<line x1="480.00" y1="94.80" x2="566.00" y2="94.80" stroke="#d0d0d0" stroke-width="0.5" stroke-dasharray="1.5 2"/>
+<path d="M480.00,108.40 L566.00,108.40" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" id="b_speed_incline"/>
+<line x1="480.00" y1="122.00" x2="480.00" y2="125.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="523.00" y1="122.00" x2="523.00" y2="125.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="566.00" y1="122.00" x2="566.00" y2="125.00" stroke="#1a1a1a" stroke-width="0.7" />
+</g>
+<g id="b_torque_incline" inkscape:label="b_torque_incline" >
+<line x1="620.00" y1="108.97" x2="680.00" y2="108.97" stroke="#8a8a8a" stroke-width="0.5" />
+<path id="b_torque_incline_JM_band" d="M620.00,104.13 L620.60,103.70 L621.20,103.27 L621.80,102.76 L622.40,102.11 L623.00,101.18 L623.60,99.97 L624.20,98.59 L624.80,97.04 L625.40,95.49 L626.00,94.06 L626.60,92.71 L627.20,91.36 L627.80,90.14 L628.40,88.98 L629.00,87.82 L629.60,86.79 L630.20,85.98 L630.80,85.36 L631.40,84.96 L632.00,84.82 L632.60,84.92 L633.20,85.24 L633.80,85.79 L634.40,86.56 L635.00,87.51 L635.60,88.66 L636.20,89.94 L636.80,91.22 L637.40,92.58 L638.00,93.93 L638.60,95.29 L639.20,96.64 L639.80,97.86 L640.40,98.95 L641.00,99.92 L641.60,100.73 L642.20,101.35 L642.80,101.82 L643.40,102.14 L644.00,102.31 L644.60,102.39 L645.20,102.45 L645.80,102.50 L646.40,102.57 L647.00,102.70 L647.60,102.91 L648.20,103.13 L648.80,103.42 L649.40,103.76 L650.00,104.21 L650.60,104.74 L651.20,105.28 L651.80,105.88 L652.40,106.44 L653.00,107.00 L653.60,107.49 L654.20,107.93 L654.80,108.37 L655.40,108.82 L656.00,109.25 L656.60,109.74 L657.20,110.22 L657.80,110.72 L658.40,111.14 L659.00,111.56 L659.60,111.90 L660.20,112.18 L660.80,112.46 L661.40,112.67 L662.00,112.91 L662.60,113.15 L663.20,113.44 L663.80,113.74 L664.40,114.04 L665.00,114.34 L665.60,114.56 L666.20,114.70 L666.80,114.73 L667.40,114.68 L668.00,114.63 L668.60,114.58 L669.20,114.53 L669.80,114.47 L670.40,114.40 L671.00,114.26 L671.60,114.04 L672.20,113.71 L672.80,113.24 L673.40,112.66 L674.00,111.98 L674.60,111.25 L675.20,110.51 L675.80,109.68 L676.40,108.78 L677.00,107.86 L677.60,106.95 L678.20,106.04 L678.80,105.30 L679.40,104.67 L680.00,104.14 L680.00,106.43 L679.40,107.01 L678.80,107.71 L678.20,108.53 L677.60,109.45 L677.00,110.36 L676.40,111.26 L675.80,112.05 L675.20,112.75 L674.60,113.36 L674.00,113.89 L673.40,114.35 L672.80,114.72 L672.20,114.99 L671.60,115.18 L671.00,115.30 L670.40,115.38 L669.80,115.47 L669.20,115.52 L668.60,115.56 L668.00,115.61 L667.40,115.65 L666.80,115.61 L666.20,115.51 L665.60,115.40 L665.00,115.29 L664.40,115.19 L663.80,115.08 L663.20,114.97 L662.60,114.89 L662.00,114.91 L661.40,114.94 L660.80,114.96 L660.20,114.96 L659.60,114.89 L659.00,114.74 L658.40,114.48 L657.80,114.10 L657.20,113.56 L656.60,113.03 L656.00,112.49 L655.40,112.04 L654.80,111.65 L654.20,111.27 L653.60,110.86 L653.00,110.37 L652.40,109.88 L651.80,109.32 L651.20,108.67 L650.60,107.93 L650.00,107.17 L649.40,106.41 L648.80,105.79 L648.20,105.29 L647.60,104.90 L647.00,104.60 L646.40,104.40 L645.80,104.31 L645.20,104.22 L644.60,104.18 L644.00,104.12 L643.40,104.07 L642.80,103.94 L642.20,103.74 L641.60,103.44 L641.00,103.05 L640.40,102.53 L639.80,101.87 L639.20,101.01 L638.60,99.97 L638.00,98.79 L637.40,97.48 L636.80,96.16 L636.20,94.84 L635.60,93.43 L635.00,92.06 L634.40,90.69 L633.80,89.56 L633.20,88.74 L632.60,88.24 L632.00,88.03 L631.40,88.11 L630.80,88.48 L630.20,89.13 L629.60,90.05 L629.00,91.15 L628.40,92.39 L627.80,93.68 L627.20,95.07 L626.60,96.46 L626.00,97.91 L625.40,99.26 L624.80,100.62 L624.20,101.83 L623.60,102.83 L623.00,103.71 L622.40,104.43 L621.80,105.00 L621.20,105.48 L620.60,105.95 L620.00,106.43 Z" fill="#a9a9a9" fill-opacity="0.55" stroke="none"/>
+<path id="b_torque_incline_SY_band" d="M620.00,107.83 L620.60,107.04 L621.20,105.98 L621.80,104.72 L622.40,103.46 L623.00,102.19 L623.60,100.93 L624.20,99.67 L624.80,98.41 L625.40,97.12 L626.00,95.93 L626.60,94.74 L627.20,93.55 L627.80,92.36 L628.40,91.50 L629.00,90.82 L629.60,90.15 L630.20,89.29 L630.80,88.32 L631.40,87.36 L632.00,86.39 L632.60,85.69 L633.20,85.39 L633.80,85.52 L634.40,85.86 L635.00,86.46 L635.60,87.33 L636.20,88.41 L636.80,89.54 L637.40,90.53 L638.00,91.22 L638.60,91.71 L639.20,92.17 L639.80,92.73 L640.40,93.42 L641.00,94.28 L641.60,95.29 L642.20,96.42 L642.80,97.62 L643.40,98.82 L644.00,100.02 L644.60,101.05 L645.20,101.98 L645.80,102.74 L646.40,103.34 L647.00,103.84 L647.60,104.31 L648.20,104.78 L648.80,105.24 L649.40,105.71 L650.00,106.12 L650.60,106.48 L651.20,106.76 L651.80,106.95 L652.40,107.14 L653.00,107.26 L653.60,107.37 L654.20,107.48 L654.80,107.67 L655.40,108.02 L656.00,108.55 L656.60,109.16 L657.20,109.77 L657.80,110.38 L658.40,110.98 L659.00,111.59 L659.60,112.06 L660.20,112.39 L660.80,112.59 L661.40,112.69 L662.00,112.79 L662.60,112.90 L663.20,113.00 L663.80,113.15 L664.40,113.27 L665.00,113.26 L665.60,113.06 L666.20,112.75 L666.80,112.49 L667.40,112.24 L668.00,112.00 L668.60,111.83 L669.20,111.66 L669.80,111.60 L670.40,111.57 L671.00,111.55 L671.60,111.52 L672.20,111.50 L672.80,111.37 L673.40,111.18 L674.00,110.99 L674.60,110.77 L675.20,110.55 L675.80,110.32 L676.40,110.09 L677.00,109.82 L677.60,109.50 L678.20,109.17 L678.80,108.80 L679.40,108.37 L680.00,107.83 L680.00,109.23 L679.40,109.55 L678.80,109.87 L678.20,110.19 L677.60,110.49 L677.00,110.76 L676.40,111.03 L675.80,111.30 L675.20,111.55 L674.60,111.75 L674.00,111.96 L673.40,112.11 L672.80,112.16 L672.20,112.22 L671.60,112.27 L671.00,112.32 L670.40,112.37 L669.80,112.49 L669.20,112.72 L668.60,112.94 L668.00,113.21 L667.40,113.53 L666.80,113.85 L666.20,114.17 L665.60,114.45 L665.00,114.61 L664.40,114.64 L663.80,114.51 L663.20,114.38 L662.60,114.23 L662.00,114.16 L661.40,114.10 L660.80,114.03 L660.20,113.94 L659.60,113.74 L659.00,113.39 L658.40,112.87 L657.80,112.19 L657.20,111.57 L656.60,110.95 L656.00,110.32 L655.40,109.70 L654.80,109.19 L654.20,108.83 L653.60,108.57 L653.00,108.35 L652.40,108.13 L651.80,107.94 L651.20,107.72 L650.60,107.50 L650.00,107.23 L649.40,106.86 L648.80,106.50 L648.20,106.12 L647.60,105.80 L647.00,105.49 L646.40,105.17 L645.80,104.85 L645.20,104.45 L644.60,103.91 L644.00,103.16 L643.40,102.27 L642.80,101.28 L642.20,100.17 L641.60,99.05 L641.00,97.93 L640.40,96.93 L639.80,96.11 L639.20,95.49 L638.60,95.02 L638.00,94.55 L637.40,93.89 L636.80,93.01 L636.20,91.96 L635.60,90.88 L635.00,89.81 L634.40,88.98 L633.80,88.41 L633.20,88.22 L632.60,88.45 L632.00,89.19 L631.40,90.17 L630.80,91.15 L630.20,92.13 L629.60,93.00 L629.00,93.73 L628.40,94.45 L627.80,95.18 L627.20,96.17 L626.60,97.37 L626.00,98.57 L625.40,99.77 L624.80,100.99 L624.20,102.27 L623.60,103.54 L623.00,104.82 L622.40,106.10 L621.80,107.27 L621.20,108.17 L620.60,108.81 L620.00,109.23 Z" fill="#9ad0d0" fill-opacity="0.55" stroke="none"/>
+<path d="M620.00,105.28 L620.60,104.81 L621.20,104.35 L621.80,103.88 L622.40,103.27 L623.00,102.45 L623.60,101.40 L624.20,100.21 L624.80,98.82 L625.40,97.42 L626.00,96.01 L626.60,94.61 L627.20,93.21 L627.80,91.91 L628.40,90.70 L629.00,89.48 L629.60,88.42 L630.20,87.55 L630.80,86.92 L631.40,86.54 L632.00,86.42 L632.60,86.58 L633.20,86.99 L633.80,87.68 L634.40,88.62 L635.00,89.77 L635.60,91.05 L636.20,92.37 L636.80,93.69 L637.40,95.01 L638.00,96.32 L638.60,97.64 L639.20,98.82 L639.80,99.86 L640.40,100.74 L641.00,101.48 L641.60,102.08 L642.20,102.54 L642.80,102.88 L643.40,103.10 L644.00,103.23 L644.60,103.29 L645.20,103.35 L645.80,103.42 L646.40,103.48 L647.00,103.65 L647.60,103.89 L648.20,104.21 L648.80,104.61 L649.40,105.09 L650.00,105.71 L650.60,106.32 L651.20,106.98 L651.80,107.57 L652.40,108.17 L653.00,108.70 L653.60,109.16 L654.20,109.61 L654.80,110.02 L655.40,110.45 L656.00,110.87 L656.60,111.37 L657.20,111.89 L657.80,112.41 L658.40,112.82 L659.00,113.15 L659.60,113.39 L660.20,113.55 L660.80,113.71 L661.40,113.79 L662.00,113.90 L662.60,114.02 L663.20,114.20 L663.80,114.40 L664.40,114.60 L665.00,114.80 L665.60,115.00 L666.20,115.12 L666.80,115.14 L667.40,115.17 L668.00,115.12 L668.60,115.07 L669.20,115.01 L669.80,114.95 L670.40,114.89 L671.00,114.78 L671.60,114.61 L672.20,114.35 L672.80,113.98 L673.40,113.50 L674.00,112.91 L674.60,112.32 L675.20,111.63 L675.80,110.83 L676.40,110.02 L677.00,109.13 L677.60,108.21 L678.20,107.29 L678.80,106.51 L679.40,105.84 L680.00,105.28" fill="none" stroke="#6b6b6b" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" id="b_torque_incline_JM_mean"/>
+<path d="M620.00,108.53 L620.60,107.92 L621.20,107.08 L621.80,106.00 L622.40,104.76 L623.00,103.50 L623.60,102.24 L624.20,100.97 L624.80,99.71 L625.40,98.45 L626.00,97.25 L626.60,96.05 L627.20,94.85 L627.80,93.77 L628.40,92.97 L629.00,92.30 L629.60,91.57 L630.20,90.71 L630.80,89.74 L631.40,88.76 L632.00,87.79 L632.60,87.07 L633.20,86.81 L633.80,86.97 L634.40,87.42 L635.00,88.13 L635.60,89.08 L636.20,90.19 L636.80,91.27 L637.40,92.21 L638.00,92.89 L638.60,93.38 L639.20,93.83 L639.80,94.42 L640.40,95.18 L641.00,96.11 L641.60,97.20 L642.20,98.30 L642.80,99.47 L643.40,100.53 L644.00,101.59 L644.60,102.48 L645.20,103.21 L645.80,103.79 L646.40,104.22 L647.00,104.65 L647.60,105.04 L648.20,105.45 L648.80,105.86 L649.40,106.26 L650.00,106.67 L650.60,106.99 L651.20,107.22 L651.80,107.46 L652.40,107.63 L653.00,107.81 L653.60,107.98 L654.20,108.16 L654.80,108.43 L655.40,108.86 L656.00,109.43 L656.60,110.04 L657.20,110.65 L657.80,111.27 L658.40,111.88 L659.00,112.49 L659.60,112.90 L660.20,113.16 L660.80,113.31 L661.40,113.39 L662.00,113.47 L662.60,113.55 L663.20,113.69 L663.80,113.82 L664.40,113.95 L665.00,113.93 L665.60,113.75 L666.20,113.46 L666.80,113.18 L667.40,112.89 L668.00,112.61 L668.60,112.37 L669.20,112.18 L669.80,112.05 L670.40,112.00 L671.00,111.95 L671.60,111.93 L672.20,111.86 L672.80,111.79 L673.40,111.65 L674.00,111.46 L674.60,111.27 L675.20,111.05 L675.80,110.80 L676.40,110.55 L677.00,110.30 L677.60,110.00 L678.20,109.67 L678.80,109.34 L679.40,108.96 L680.00,108.53" fill="none" stroke="#0f8a8a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" id="b_torque_incline_SY_mean"/>
+<line x1="620.00" y1="82.00" x2="620.00" y2="128.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="620.00" y1="128.00" x2="680.00" y2="128.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="617.00" y1="124.83" x2="620.00" y2="124.83" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="615.00" y="127.63" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >−0.1</text>
+<line x1="617.00" y1="108.97" x2="620.00" y2="108.97" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="615.00" y="111.77" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0</text>
+<line x1="617.00" y1="93.10" x2="620.00" y2="93.10" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="615.00" y="95.90" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0.1</text>
+<line x1="620.00" y1="128.00" x2="620.00" y2="131.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="620.00" y="140.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >0</text>
+<line x1="650.00" y1="128.00" x2="650.00" y2="131.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="650.00" y="140.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >50</text>
+<line x1="680.00" y1="128.00" x2="680.00" y2="131.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="680.00" y="140.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >100</text>
+</g>
+</g>
+<g id="b_row_wave" inkscape:label="b_row_wave" >
+<path d="M250.00,167.00 L256.00,161.00 L262.00,167.00 L268.00,161.00 L274.00,167.00" fill="none" stroke="#1a1a1a" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="280.00" y="163.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a" >Level, 0.6–1.2 m/s</text>
+<text x="280.00" y="174.50" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >triangle wave, 0.1 m/s²</text>
+<line x1="368.00" y1="174.00" x2="428.00" y2="174.00" stroke="#8a8a8a" stroke-width="0.6" stroke-dasharray="2 2"/>
+<g id="b_treadmill_wave" inkscape:label="b_treadmill_wave" transform="rotate(-0.0 398.00 169.00)">
+<rect x="368.00" y="165.00" width="60.00" height="8.00" rx="4.0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.8" />
+<circle cx="372.00" cy="169.00" r="2.4" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+<circle cx="424.00" cy="169.00" r="2.4" fill="#fff" stroke="#1a1a1a" stroke-width="0.7"/>
+</g>
+<text x="434.00" y="177.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >0°</text>
+<g id="b_plot_wave" inkscape:label="b_plot_wave" >
+<line x1="480.00" y1="148.00" x2="480.00" y2="182.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="480.00" y1="182.00" x2="566.00" y2="182.00" stroke="#1a1a1a" stroke-width="0.7" />
+<line x1="477.00" y1="175.20" x2="480.00" y2="175.20" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="475.00" y="178.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >0.6</text>
+<line x1="480.00" y1="175.20" x2="566.00" y2="175.20" stroke="#d0d0d0" stroke-width="0.5" stroke-dasharray="1.5 2"/>
+<line x1="477.00" y1="154.80" x2="480.00" y2="154.80" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="475.00" y="157.60" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="end" font-weight="normal" font-style="normal" fill="#1a1a1a" >1.2</text>
+<line x1="480.00" y1="154.80" x2="566.00" y2="154.80" stroke="#d0d0d0" stroke-width="0.5" stroke-dasharray="1.5 2"/>
+<path d="M480.00,175.20 L488.60,154.80 L497.20,175.20 L505.80,154.80 L514.40,175.20 L523.00,154.80 L531.60,175.20 L540.20,154.80 L548.80,175.20 L557.40,154.80 L566.00,175.20" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" id="b_speed_wave"/>
+<line x1="480.00" y1="182.00" x2="480.00" y2="185.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="480.00" y="194.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >0</text>
+<line x1="523.00" y1="182.00" x2="523.00" y2="185.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="523.00" y="194.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >30</text>
+<line x1="566.00" y1="182.00" x2="566.00" y2="185.00" stroke="#1a1a1a" stroke-width="0.7" />
+<text x="566.00" y="194.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >60</text>
+</g>
+</g>
+<text x="523.00" y="205.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >Time (s)</text>
+<text x="456.00" y="105.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" transform="rotate(-90 456 105.0)">Belt speed (m s⁻¹)</text>
+<g id="b_torque_labels" inkscape:label="b_torque_labels" >
+<text x="590.00" y="75.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" transform="rotate(-90 590 75.0)">Motor torque (N·m/kg)</text>
+<text x="650.00" y="151.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >Gait cycle (%)</text>
+<rect x="598.00" y="162.50" width="14.00" height="7.00" rx="0" fill="#a9a9a9" stroke="none" stroke-width="0" fill-opacity="0.55"/>
+<line x1="598.00" y1="166.00" x2="612.00" y2="166.00" stroke="#6b6b6b" stroke-width="1.2" />
+<text x="616.00" y="168.80" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Joint moment</text>
+<rect x="598.00" y="173.50" width="14.00" height="7.00" rx="0" fill="#9ad0d0" stroke="none" stroke-width="0" fill-opacity="0.55"/>
+<line x1="598.00" y1="177.00" x2="612.00" y2="177.00" stroke="#0f8a8a" stroke-width="1.2" />
+<text x="616.00" y="179.80" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Synthetic</text>
+<text x="598.00" y="190.80" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >one participant,</text>
+<text x="598.00" y="200.80" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >mean ± 1 SD of strides</text>
+</g>
+</g>
+<g id="panel_c" inkscape:label="panel_c" transform="translate(0 12)">
+<text x="4.00" y="236.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" font-style="normal" fill="#1a1a1a" >c</text>
+<defs><marker id="tl_arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker></defs>
+<line x1="14.00" y1="276.00" x2="681.00" y2="276.00" stroke="#8a8a8a" stroke-width="0.7" marker-end="url(#tl_arrow)" id="c_time_arrow"/>
+<g id="c_familiarization" inkscape:label="c_familiarization" >
+<text x="59.00" y="236.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >Familiarization</text>
+<text x="59.00" y="247.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#8a8a8a" >5 min each, 1.2 m/s</text>
+<rect x="20.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_fam_SY"/>
+<rect x="68.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.9" id="c_fam_JM"/>
+</g>
+<g id="c_standing" inkscape:label="c_standing" >
+<text x="131.00" y="236.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >Standing</text>
+<text x="131.00" y="247.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#8a8a8a" >5 min</text>
+<text x="131.00" y="297.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#8a8a8a" >no exoskeleton</text>
+<rect x="116.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#fff" stroke="#1a1a1a" stroke-width="0.9" id="c_stand"/>
+</g>
+<g id="c_metabolic_trials" inkscape:label="c_metabolic_trials" >
+<text x="377.00" y="236.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >Metabolic trials (example order)</text>
+<text x="377.00" y="247.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#8a8a8a" >3 conditions × 3 controllers, order randomized per participant; 5 min walking, 3 min rest</text>
+<g id="c_trial_1" inkscape:label="c_trial_1" >
+<rect x="170.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.9" id="c_trial_1_block"/>
+<path d="M175.40,262.00 L180.20,257.20 L185.00,262.00 L189.80,257.20 L194.60,262.00" fill="none" stroke="#1a1a1a" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="c_trial_2" inkscape:label="c_trial_2" >
+<rect x="218.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.9" id="c_trial_2_block"/>
+<line x1="225.00" y1="260.00" x2="241.00" y2="260.00" stroke="#1a1a1a" stroke-width="0.9" />
+</g>
+<g id="c_trial_3" inkscape:label="c_trial_3" >
+<rect x="266.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_trial_3_block"/>
+<path d="M273.00,262.00 L289.00,262.00 L289.00,259.18 Z" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="c_trial_4" inkscape:label="c_trial_4" >
+<rect x="314.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_trial_4_block"/>
+<line x1="321.00" y1="260.00" x2="337.00" y2="260.00" stroke="#1a1a1a" stroke-width="0.9" />
+</g>
+<g id="c_trial_5" inkscape:label="c_trial_5" >
+<rect x="362.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.9" id="c_trial_5_block"/>
+<path d="M367.40,262.00 L372.20,257.20 L377.00,262.00 L381.80,257.20 L386.60,262.00" fill="none" stroke="#1a1a1a" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="c_trial_6" inkscape:label="c_trial_6" >
+<rect x="410.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.9" id="c_trial_6_block"/>
+<path d="M417.00,262.00 L433.00,262.00 L433.00,259.18 Z" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="c_trial_7" inkscape:label="c_trial_7" >
+<rect x="458.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.9" id="c_trial_7_block"/>
+<line x1="465.00" y1="260.00" x2="481.00" y2="260.00" stroke="#1a1a1a" stroke-width="0.9" />
+</g>
+<g id="c_trial_8" inkscape:label="c_trial_8" >
+<rect x="506.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.9" id="c_trial_8_block"/>
+<path d="M513.00,262.00 L529.00,262.00 L529.00,259.18 Z" fill="#d9d9d9" stroke="#1a1a1a" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="c_trial_9" inkscape:label="c_trial_9" >
+<rect x="554.00" y="266.00" width="30.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_trial_9_block"/>
+<path d="M559.40,262.00 L564.20,257.20 L569.00,262.00 L573.80,257.20 L578.60,262.00" fill="none" stroke="#1a1a1a" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M188.00,289.00 L188.00,292.00 L200.00,292.00 L200.00,289.00" fill="none" stroke="#1a1a1a" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" id="c_avg_bracket"/>
+<text x="204.00" y="297.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="start" font-weight="normal" font-style="normal" fill="#8a8a8a" >last 2 min averaged</text>
+</g>
+<g id="c_incline_sweep" inkscape:label="c_incline_sweep" >
+<text x="633.00" y="236.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1a1a1a" >Incline sweep</text>
+<text x="633.00" y="247.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#8a8a8a" >30 s each, 0.8 m/s</text>
+<rect x="600.00" y="266.00" width="7.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_sweep_8deg"/>
+<text x="603.50" y="297.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >8°</text>
+<rect x="615.00" y="266.00" width="7.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_sweep_6deg"/>
+<text x="618.50" y="297.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >6°</text>
+<rect x="630.00" y="266.00" width="7.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_sweep_4deg"/>
+<text x="633.50" y="297.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >4°</text>
+<rect x="645.00" y="266.00" width="7.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_sweep_2deg"/>
+<text x="648.50" y="297.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >2°</text>
+<rect x="660.00" y="266.00" width="7.00" height="20.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" id="c_sweep_0deg"/>
+<text x="663.50" y="297.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#1a1a1a" >0°</text>
+</g>
+<g id="c_respirometer_span" inkscape:label="c_respirometer_span" >
+<path d="M116,305.00 L116,308.00 L584.00,308.00 L584.00,305.00" fill="none" stroke="#0f8a8a" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" />
+<text x="350.00" y="319.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="8" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0f8a8a" >Respirometer worn</text>
+</g>
+<g id="c_legend" inkscape:label="c_legend" >
+<text x="196.00" y="334.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="end" font-weight="normal" font-style="normal" fill="#8a8a8a" >Controller:</text>
+<rect x="204.00" y="326.00" width="11.00" height="9.00" rx="0" fill="#e2e2e2" stroke="#1a1a1a" stroke-width="0.9" />
+<text x="220.00" y="334.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Zero torque</text>
+<rect x="304.00" y="326.00" width="11.00" height="9.00" rx="0" fill="#a9a9a9" stroke="#1a1a1a" stroke-width="0.9" />
+<text x="320.00" y="334.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Joint moment</text>
+<rect x="412.00" y="326.00" width="11.00" height="9.00" rx="0" fill="#9ad0d0" stroke="#0f8a8a" stroke-width="0.9" />
+<text x="428.00" y="334.00" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" font-size="9.3" text-anchor="start" font-weight="normal" font-style="normal" fill="#1a1a1a" >Synthetic</text>
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowOWY5OTg1Zi00OTY4LTRkNGEtOWU2MS0zMjQ3NWEwZWM1NWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI73l/NLDrDbSh+d0HSCKqYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmZjJjOWZiNy1iYjY3LTQzZTAtYjQ5Ni1mNTAyNmRjMTEyNmFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo1nZad4ai4h4sSjiQDugFCQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg1R0cwSldqo/p6ls5Jof6fF/fnmTHT+iRws/33pXFMXGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDrb7mgj0McBilK/3dPxBf8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDQS5SJJJPTQ1ailAzeXK6yGZhdTJQ6j5+IOHToScp0aZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0Gb3NZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA5Zjk5ODVmLTQ5NjgtNGQ0YS05ZTYxLTMyNDc1YTBlYzU1Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmUzN2U5Mzk2LWEyY2EtNDZjOC04YzQzLWQxNTNiOWNhNjgyMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDVHRzBKV2qj+nqWzkmh/p8X9+eZMdP6JHCz/felcUxcaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjK1wEuyIm9TtmSHpkxH9r372dexKu/mTN4qvTqyA6FCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggi2m3ZjldQ7+Mo0H9fjgO8RunRSH+bxcWXBqSNUmgeLx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB0WcOrWL3b8yvwbtRdFAnOIb8fG98mHMn2ycVh5wjQuIsa/reKI1KVLmU9jL0PBB9TzUm5IzNcaL6akfDA8ECo=</c2pa:manifest></metadata></svg>
