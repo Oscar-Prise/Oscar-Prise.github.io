@@ -1,0 +1,160 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% =============================================================================
+% One-page RESUME (builds files/oscar-luo-resume.pdf). The longer CV is main.tex.
+% Content mirrors resume.html on the website -- edit both together.
+% Build:  xelatex resume.tex   then copy resume.pdf -> ../files/oscar-luo-resume.pdf
+% Bullet rule: every bullet starts with a past-tense action verb, no final period.
+% =============================================================================
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.3cm, top=.7cm, right=1.3cm, bottom=1.1cm, footskip=.45cm}
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\renewcommand{\acvSectionTopSkip}{1.6mm}
+\renewcommand{\acvSectionContentTopSkip}{1.2mm}
+\usepackage[nolinks]{qrcode}
+\makeatletter
+\renewcommand*{\sectionstyleface}[1]{{\fontsize{13.5pt}{1em}\bodyfont\bfseries #1}}
+\makeatother
+\renewcommand{\acvHeaderAfterSocialSkip}{2.5mm}
+% cvparagraph does not start a new line after \cvsection; this wrapper does
+\newenvironment{resumepar}{\par\vspace{1.5mm}\paragraphstyle}{\par\vspace{0.5mm}}
+
+\name{Yuexin (Oscar)}{Luo}
+\position{Mechanical Engineer{\enskip\cdotp\enskip}Exoskeleton Design \& Control}
+\address{Pittsburgh, PA, USA}
+\mobile{+1 540-750-5654}
+\email{oluo@andrew.cmu.edu}
+\homepage{oscar-prise.github.io}
+\linkedin{yuexin-luo-496149250}
+
+\newcommand{\Nm}{N$\cdot$m}
+
+\begin{document}
+
+\makecvheader[C]
+
+% QR codes: LinkedIn and portfolio, top-right corner
+\begin{tikzpicture}[remember picture, overlay]
+  \node[anchor=north east, xshift=-1.3cm, yshift=-0.6cm, align=center, inner sep=0pt]
+    at (current page.north east)
+    {\begin{tabular}{@{}c@{\hspace{6pt}}c@{}}
+      \href{https://www.linkedin.com/in/yuexin-luo-496149250/}{\qrcode[height=1.3cm]{https://www.linkedin.com/in/yuexin-luo-496149250/}} &
+      \href{https://oscar-prise.github.io/}{\qrcode[height=1.3cm]{https://oscar-prise.github.io/}}\\[1pt]
+      {\fontsize{6pt}{1em}\bodyfont\scshape\color{graytext} LinkedIn} &
+      {\fontsize{6pt}{1em}\bodyfont\scshape\color{graytext} Portfolio}
+    \end{tabular}};
+\end{tikzpicture}%
+
+\makecvfooter
+  {December 11, 2026}
+  {Yuexin (Oscar) Luo~~~·~~~Resume}
+  {\thepage}
+
+% -----------------------------------------------------------------------------
+% Skills first: the employer's priorities, where a skimming reader looks first
+\cvsection{Skills}
+\begin{cvskills}
+  \cvskill{Mechanical Design}{SolidWorks (CSWE) | Siemens NX | Fusion 360 | Surface modeling | FEA | Design for manufacturing}
+  \cvskill{Prototyping}{3D printing (PLA, PAHT-CF) | Mill \& lathe machining | Welding | Soldering}
+  \cvskill{Sensors \& Controls}{Sensor and electronics integration | Gait-phase estimation | MATLAB/Simulink | STM32 | Jetson | SPI}
+  \cvskill{Human Testing}{Protocol design | COSMED K5 | Vicon motion capture | Bertec treadmill | Surface EMG}
+  \cvskill{Programming}{Python | C/C++ | C\# | OpenSim | SCONE | Reinforcement learning (PPO, SAC)}
+\end{cvskills}
+
+\cvsection{Education}
+\begin{cvskills}
+  \cvskill{M.S. Carnegie Mellon University}{Mechanical Engineering (Research), Control \& Robotics | GPA 3.96/4.0 | Expected May 2027}
+  \cvskill{B.S. Virginia Tech}{Mechanical Engineering, Robotics \& Mechatronics | May 2023 | SOLIDWORKS CSWE certified}
+\end{cvskills}
+
+% -----------------------------------------------------------------------------
+\cvsection{Research Experience}
+\begin{cventries}
+  \cventry
+    {Hip Exoskeleton Lead Designer}
+    {Metamobility Lab, Carnegie Mellon University}
+    {Pittsburgh, PA, USA}
+    {Sep. 2025 -- May 2026}
+    {\begin{cvitems}
+      \item {Reverse-engineered a commercial hip exoskeleton without manufacturer drawings, cutting device weight from 4.2~kg to 3.0~kg in 3 months}
+      \item {Converted the commercial device to the lab's motor, driver board, and controller, including a motor housing designed in SolidWorks}
+      \item {Traced motor rocking to the gap between body and device through 26 build--test iterations of 7 pelvis designs in one semester}
+      \item {Designed a close-fitting thigh cuff that raised torque before motor rocking from 12~\Nm{} to 17~\Nm{} and halved the number of straps}
+      \item {Supported a 3-subject pilot in which the third version cut net metabolic rate by 12.9\% versus walking without the device}
+    \end{cvitems}}
+
+  \cventry
+    {Graduate Researcher, Exoskeleton Control \& Sim-to-Real}
+    {Metamobility Lab, Carnegie Mellon University}
+    {Pittsburgh, PA, USA}
+    {Jun. 2026 -- Present}
+    {\begin{cvitems}
+      \item {Implemented and compared 3 gait-phase estimators (time-based and two phase-variable) on a hip exoskeleton across speed changes}
+      \item {Diagnosed double-peak torque commands during speed changes, caused by a rolling-average stride period that lagged the true stride}
+      \item {Designed a study that estimates human--exoskeleton fit error from onboard IMU and encoder signals, with motion capture as ground truth}
+    \end{cvitems}}
+
+  \cventry
+    {Graduate Researcher, Human-Subject Experiments}
+    {Metamobility Lab, Carnegie Mellon University}
+    {Pittsburgh, PA, USA}
+    {Sep. 2025 -- Present}
+    {\begin{cvitems}
+      \item {Redesigned the outdoor protocol of a knee exoskeleton study, replacing a 3-hour metabolic test per participant with a 45-second terrain trial}
+      \item {Collected metabolic, motion-capture, and treadmill data for a 10-participant hip exoskeleton controller study}
+      \item {Supported 5 human-subject experiments with COSMED K5, Vicon, Bertec treadmill, and surface EMG data collection and processing}
+      \item {Mentored 3 undergraduate researchers, including one through an FEA study of the thigh structure}
+    \end{cvitems}}
+\end{cventries}
+
+% -----------------------------------------------------------------------------
+\cvsection{Work Experience}
+\begin{cventries}
+  \cventry
+    {Equipment Engineer}
+    {Hounen Solar America Inc.}
+    {Orangeburg, SC, USA}
+    {Jul. 2023 -- Dec. 2023}
+    {\begin{cvitems}
+      \item {Reduced unplanned downtime of a solar-cell stringer soldering machine by 40\%}
+      \item {Cut assembly-line blockages from twice a day to once every 3 days using FMEA}
+      \item {Wrote standard operating procedures for 4 machines, cutting average training time by 50\% for 12+ employees}
+    \end{cvitems}}
+
+  \cventry
+    {Lab Assistant}
+    {Soochow University Embedded Systems Lab}
+    {Suzhou, China}
+    {Apr. 2024 -- Mar. 2025}
+    {\begin{cvitems}
+      \item {Developed SPI communication between 2 microcontrollers and a host computer for a graduate research project}
+      \item {Soldered components onto 68 PCBs for an undergraduate course}
+    \end{cvitems}}
+\end{cventries}
+
+% -----------------------------------------------------------------------------
+\cvsection{Projects}
+\begin{cventries}
+  \cventry
+    {Team of 3, First Author}
+    {Legged System CPG Project, Carnegie Mellon University}
+    {Pittsburgh, PA, USA}
+    {Fall 2026}
+    {\begin{cvitems}
+      \item {Added a CPG-timed push-off to a Simulink model of two walkers carrying an object, keeping the pair walking 60~s versus a fall at 17.8~s}
+      \item {Confirmed a stable gait with a Poincaré map (largest eigenvalue 0.96) across 200+ simulations}
+    \end{cvitems}}
+
+\end{cventries}
+
+% -----------------------------------------------------------------------------
+\cvsection{Publications}
+\begin{resumepar}
+N. Shoemaker-Trejo, \textbf{Y. Luo}, R. Joshi, J. An, D. Park, A. Young, I. Kang, ``Synthesized Assistance Labels Enable Task-Agnostic Hip Exoskeleton Control Without Device-Specific Joint Moment Data,'' manuscript in preparation.\\[2pt]
+I. Park, I. Choi, R. Joshi, J. An, \textbf{Y. Luo}, I. Kang, ``Soft Impedance Learning for Knee Exoskeleton Control,'' manuscript in preparation.
+\end{resumepar}
+
+\end{document}
