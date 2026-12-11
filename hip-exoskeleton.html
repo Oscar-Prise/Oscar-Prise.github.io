@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hip Exoskeleton Hardware | Oscar Luo</title>
+<meta name="description" content="Design project: three hip exoskeleton versions that stop motor rocking and cut walking effort.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f5fa8'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'%3EOL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="container nav-row">
+    <a class="brand" href="index.html">Oscar Luo <small>Exoskeleton Design &amp; Control</small></a>
+    <nav aria-label="Main">
+      <ul class="navlinks">
+        <li><a href="index.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-cta" href="mailto:oluo@andrew.cmu.edu">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<nav class="proj-tabs" aria-label="Projects">
+  <div class="container"><ol>
+    <li><a href="hip-exoskeleton.html" aria-current="page">1. Hip Exoskeleton Hardware</a></li>
+    <li><a href="knee-amp-study.html">2. AMP Study</a></li>
+    <li><a href="synthetic-torque-study.html">3. Synthetic Torque Study</a></li>
+    <li><a href="cpg-walkers.html">4. Legged System CPG Project</a></li>
+  </ol></div>
+</nav>
+
+<main id="main">
+  <header class="proj-head">
+    <div class="container">
+      <p class="eyebrow">Project 1 · Design project (IDEC)</p>
+      <h1>Hip Exoskeleton Hardware</h1>
+      <p class="summary">I led the hardware design of the lab's hip exoskeleton through three versions. The final design holds 17 N·m of torque without the motor rocking on the body, and in a 3-person pilot it cut the effort of walking by 12.9%.</p>
+      <dl class="factbox">
+        <div><dt>My role</dt><dd>Lead hardware designer</dd></div>
+        <div><dt>When</dt><dd>Sep 2025 – May 2026</dd></div>
+        <div><dt>Where</dt><dd>Metamobility Lab, Carnegie Mellon</dd></div>
+        <div><dt>Skills used</dt><dd>SolidWorks, prototyping, machining, testing</dd></div>
+      </dl>
+      <figure class="media-hero">
+        <video src="portfolio/media/running.mp4" poster="portfolio/media/running-poster.jpg" muted loop playsinline preload="metadata" data-autoplay controls aria-label="Running on a treadmill in the hip exoskeleton"></video>
+      </figure>
+    </div>
+  </header>
+
+  <!-- ===================== INTRODUCTION ===================== -->
+  <section class="doc-section" id="introduction">
+    <div class="container">
+      <h2><span class="num">I</span>Introduction</h2>
+      <div class="prose">
+        <p><b>A hip exoskeleton can make walking easier, but only if its torque reaches the body.</b> Lighter walking effort matters to older adults, to people whose gait is weakened, and to workers who stand and walk all day. A device that shifts on the body wastes its torque before it reaches the person.</p>
+        <p><b>The commercial device our lab started from could not deliver its rated torque.</b> It is rated for 32 N·m, but its motor began to rock around my hip at about 9 N·m. When the motor rocks, torque is lost and the motor's encoder no longer reads the true hip angle, so the controller is misled as well.</p>
+      </div>
+      <div class="callout">
+        <h3>Project objective</h3>
+        <p>Build a research hip exoskeleton that (1) applies torque without rocking, (2) stays light, (3) fits more than one person, and (4) lowers the metabolic cost of walking.</p>
+      </div>
+      <div class="callout">
+        <h3>My role</h3>
+        <p>I led the design of Versions 1 and 2: CAD in SolidWorks, 3D printing, machining, and bench and walking tests. In May 2026 I handed the hardware to a PhD student. For Version 3, I made the pelvis interface adjustable, offset the motor, redesigned the straps, and supported the metabolic pilot.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DESIGN ===================== -->
+  <section class="doc-section" id="design">
+    <div class="container">
+      <h2><span class="num">D</span>Design</h2>
+      <div class="prose">
+        <p><b>Each version fixed the main weakness of the one before it.</b> Click a render to rotate it in full 360° at 4K.</p>
+      </div>
+      <div class="grid3">
+        <div class="panel">
+          <a class="render media" href="images/V1_render_4k/Data/index.html" aria-label="Open the Version 1 360-degree render"><img src="portfolio/media/mark1-slow.gif" alt="Rotating CAD render of Version 1, a converted commercial hip exoskeleton" loading="lazy"><span class="fs-btn">360° view</span></a>
+          <div class="pbody">
+            <p class="label">Version 1 · Light</p>
+            <h3>Reverse-engineer the commercial device</h3>
+            <p>Rebuilt the device in CAD from measurements alone, with no drawings, and fitted our own motor and controller. Weight fell from 4.2 kg to 3.0 kg in 3 months.</p>
+          </div>
+        </div>
+        <div class="panel">
+          <a class="render media" href="images/V2_render_4k/Data/index.html" aria-label="Open the Version 2 360-degree render"><img src="portfolio/media/mark2-slow.gif" alt="Rotating CAD render of Version 2, a body-fitted hip exoskeleton with a thigh cuff" loading="lazy"><span class="fs-btn">360° view</span></a>
+          <div class="pbody">
+            <p class="label">Version 2 · Stable</p>
+            <h3>Fit the body closely</h3>
+            <p>Surface-modeled the pelvis from my own body, removed the loose hinge, and added a close-fitting thigh cuff next to the motor.</p>
+          </div>
+        </div>
+        <div class="panel">
+          <a class="render media" href="images/V3_render_4k/Data/index.html" aria-label="Open the Version 3 360-degree render"><img src="portfolio/media/mark3-slow.gif" alt="Rotating CAD render of Version 3, an adjustable hip exoskeleton" loading="lazy"><span class="fs-btn">360° view</span></a>
+          <div class="pbody">
+            <p class="label">Version 3 · Adjustable</p>
+            <h3>Fit many users</h3>
+            <p>Made the pelvis interface adjustable, offset the motor to clear the hip bone, and replaced two belts with two lighter cross belts.</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin-top:34px;">Finding the cause of rocking took 26 iterations</h3>
+      <div class="prose">
+        <p><b>Every failed design shared one cause: a gap between the body and the device.</b> In one semester I built and tested 7 pelvis back-plate designs and 3 off-the-shelf hinges, 26 iterations in all. Each gap let the device tilt around wherever the straps sat.</p>
+      </div>
+      <div class="grid2">
+        <figure class="panel">
+          <div class="media white"><img src="images/gen1-pelvis-iterations.jpg" alt="Seven 3D-printed pelvis back-plate drafts laid out in order" loading="lazy"></div>
+          <figcaption class="pbody"><b>Seven pelvis back-plates, in order.</b> Each draft was fit-checked on my body and replaced when it left a gap.</figcaption>
+        </figure>
+        <figure class="panel">
+          <div class="media"><video src="videos/gen1-mcmaster-hinge-play.mp4" muted loop playsinline preload="metadata" data-autoplay aria-label="A metal hinge wobbling because of play between pin and leaf"></video></div>
+          <figcaption class="pbody"><b>Play in an off-the-shelf hinge.</b> The gap between pin and leaf let the motor rock. I later removed the separate hinge altogether.</figcaption>
+        </figure>
+      </div>
+      <div class="grid2">
+        <figure class="panel">
+          <div class="media white"><img src="portfolio/media/pictogram-rocking.png" alt="Pictogram: the motor rocks around the hip when the device is held only at its far ends" loading="lazy" style="height:100%;width:auto;"></div>
+          <figcaption class="pbody"><b>Before: held only at the far ends.</b> Small play at a distant strap becomes a large motion at the motor.</figcaption>
+        </figure>
+        <figure class="panel">
+          <div class="media white"><img src="portfolio/media/pictogram-stable.png" alt="Pictogram: a thigh cuff close to the motor keeps it aligned with the hip" loading="lazy" style="height:100%;width:auto;"></div>
+          <figcaption class="pbody"><b>After: held close to the motor.</b> The thigh cuff in Version 2 constrains the device next to the joint, so the motor stays aligned.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EVALUATION ===================== -->
+  <section class="doc-section" id="evaluation">
+    <div class="container">
+      <h2><span class="num">E</span>Evaluation</h2>
+      <div class="prose">
+        <p><b>Version 2 stopped the rocking: the motor stayed aligned at 17 N·m, up from 12 N·m in Version 1.</b> The videos show the difference. The encoder plots below show its effect on sensing: in Version 1 the encoder angle drifts far from the true hip angle; in Version 2 it tracks it closely.</p>
+      </div>
+      <div class="grid2">
+        <figure class="panel">
+          <div class="media"><video src="videos/gen1-rocking-marching.mp4" muted loop playsinline preload="metadata" data-autoplay aria-label="Version 1 rocking on the body at 12 N·m while marching in place"></video></div>
+          <div class="pbody">
+            <p class="label"><span class="no">✗</span> Version 1 · 12 N·m</p>
+            <p>The motor rocks around the hip.</p>
+            <img src="portfolio/media/encoder-v1.svg" alt="Version 1: encoder angle deviates widely from the true hip angle over the gait cycle" loading="lazy" style="margin-top:10px;">
+          </div>
+        </figure>
+        <figure class="panel">
+          <div class="media"><video src="videos/gen2-walking-steady.mp4" poster="images/gen2-walking-poster.jpg" muted loop playsinline preload="metadata" data-autoplay aria-label="Version 2 walking steadily at 17 N·m"></video></div>
+          <div class="pbody">
+            <p class="label"><span class="ok">✓</span> Version 2 · 17 N·m</p>
+            <p>The motor stays aligned during walking.</p>
+            <img src="portfolio/media/encoder-v2.svg" alt="Version 2: encoder angle closely follows the true hip angle over the gait cycle" loading="lazy" style="margin-top:10px;">
+          </div>
+        </figure>
+      </div>
+
+      <div class="prose">
+        <p><b>Version 3 met all four objectives, two of them only in a pilot.</b> The table scores each version against the objectives set in the introduction.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Objective</th><th>Version 1</th><th>Version 2</th><th>Version 3</th></tr></thead>
+          <tbody>
+            <tr><td>Torque without rocking</td><td><span class="no">✗</span> rocked at 12 N·m</td><td><span class="ok">✓</span> none up to 17 N·m</td><td><span class="ok">✓</span> none at the ~10 N·m pilot torque</td></tr>
+            <tr><td>Weight (with battery)</td><td class="num">3.0 kg</td><td class="num">4.1 kg</td><td class="num">3.2 kg</td></tr>
+            <tr><td>Fits more than one person</td><td>Partly: poor pelvis fit</td><td><span class="no">✗</span> my body only</td><td><span class="ok">✓</span> adjustable pelvis</td></tr>
+            <tr><td>Straps</td><td>Baseline</td><td><span class="ok">✓</span> half as many</td><td><span class="ok">✓</span> two cross belts</td></tr>
+            <tr><td>Metabolic cost of walking</td><td>—</td><td>—</td><td><span class="ok">✓</span> −12.9% (n = 3)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid2">
+        <figure class="panel">
+          <div class="media white"><img src="portfolio/media/v3-k5.jpg" alt="Participant walking on a treadmill in Version 3 while wearing a COSMED K5 metabolic mask" loading="lazy"></div>
+          <figcaption class="pbody"><b>Metabolic pilot.</b> A COSMED K5 mask measured oxygen use while each participant walked with and without the device.</figcaption>
+        </figure>
+        <figure class="panel">
+          <div class="media white fit" style="padding:10px;"><img src="portfolio/media/metabolic.svg" alt="Net metabolic rate without the exoskeleton and with it on: a 12.9 plus or minus 5.5 percent reduction across three subjects" loading="lazy"></div>
+          <figcaption class="pbody"><b>Walking took 12.9 ± 5.5% less energy with Version 3.</b> All three participants improved, by 7.4% to 18.4%.</figcaption>
+        </figure>
+      </div>
+
+      <div class="callout">
+        <h3>How effective was the design?</h3>
+        <p>The rocking problem is solved, and the device now fits several lab members. The metabolic result is promising but limited: it is a pilot with 3 participants at about 10 N·m, well below the 17 N·m the hardware can hold. Version 3 is also 0.2 kg heavier than Version 1, the price of a closer fit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONCLUSION ===================== -->
+  <section class="doc-section" id="conclusion">
+    <div class="container">
+      <h2><span class="num">C</span>Conclusion</h2>
+      <div class="prose">
+        <p><b>Fit mattered more than weight.</b> The lightest version wasted its torque, while a heavier, closer-fitting version delivered it. Constraining the device near the motor, not only at its far ends, was the change that stopped the rocking.</p>
+        <p><b>The next step is to keep the fit and take back the weight.</b> The next study tests a partial thigh cuff that covers only the third nearest the motor. My own research has moved to the control side: estimating, from the device's own sensors, how loosely it is worn.</p>
+        <p>For every hinge, back-plate, and test along the way, read the <a href="work.html">full build log</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="pager" aria-label="Previous and next project">
+      <a href="projects.html"><span>← Back</span>All projects</a>
+      <a href="knee-amp-study.html" style="text-align:right"><span>Next →</span>AMP Study</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="container foot-row">
+    <span>© 2026 Oscar (Yuexin) Luo · Pittsburgh, PA</span>
+    <span class="foot-links">
+      <a href="mailto:oluo@andrew.cmu.edu">Email</a>
+      <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="memo.html">Portfolio memo</a>
+    </span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

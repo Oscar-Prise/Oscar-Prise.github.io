@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMP Study: Knee Exoskeleton Control | Oscar Luo</title>
+<meta name="description" content="Research study: a knee exoskeleton controller trained in simulation with an adversarial motion prior, and the human experiment that tested it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f5fa8'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'%3EOL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="container nav-row">
+    <a class="brand" href="index.html">Oscar Luo <small>Exoskeleton Design &amp; Control</small></a>
+    <nav aria-label="Main">
+      <ul class="navlinks">
+        <li><a href="index.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-cta" href="mailto:oluo@andrew.cmu.edu">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<nav class="proj-tabs" aria-label="Projects">
+  <div class="container"><ol>
+    <li><a href="hip-exoskeleton.html">1. Hip Exoskeleton Hardware</a></li>
+    <li><a href="knee-amp-study.html" aria-current="page">2. AMP Study</a></li>
+    <li><a href="synthetic-torque-study.html">3. Synthetic Torque Study</a></li>
+    <li><a href="cpg-walkers.html">4. Legged System CPG Project</a></li>
+  </ol></div>
+</nav>
+
+<main id="main">
+  <header class="proj-head">
+    <div class="container">
+      <p class="eyebrow">Project 2 · Research study (IMRD)</p>
+      <h1>AMP Study: A Knee Exoskeleton Controller Trained in Simulation</h1>
+      <p class="summary">Our lab trained a knee exoskeleton controller entirely in simulation, using an adversarial motion prior (AMP). I designed the human experiment that tested it on ramps, stairs, and level ground, and cut the outdoor protocol from 3 hours to a 45-second trial.</p>
+      <dl class="factbox">
+        <div><dt>My role</dt><dd>Human-experiment designer, 5th of 6 authors</dd></div>
+        <div><dt>When</dt><dd>2026</dd></div>
+        <div><dt>Status</dt><dd>Manuscript in preparation</dd></div>
+        <div><dt>Skills used</dt><dd>Protocol design, outdoor testing, EMG, data processing</dd></div>
+      </dl>
+      <figure class="media-hero">
+        <video src="portfolio/media/knee-impedance.mp4" poster="portfolio/media/knee-poster.jpg" controls playsinline preload="metadata" aria-label="Captioned overview of the soft impedance learning study for knee exoskeleton control"></video>
+        <figcaption style="padding:8px 12px;color:#c9d1d9;">Captioned 2-minute overview of the study, from simulation to outdoor walking.</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <!-- ===================== INTRODUCTION ===================== -->
+  <section class="doc-section" id="introduction">
+    <div class="container">
+      <h2><span class="num">I</span>Introduction</h2>
+      <div class="prose">
+        <p><b>People walk on ramps and stairs every day, and a knee exoskeleton has to help on all of them.</b> These terrains load the knee much more than level walking does. A device that only works on a treadmill does not help someone get through a city street.</p>
+        <p><b>Building a controller for each terrain normally takes extensive data collection with people.</b> Every new terrain or speed means more sessions in the lab. Training the controller in simulation could skip most of that work, but only if it then works on a real person.</p>
+      </div>
+      <div class="callout">
+        <h3>Study objective</h3>
+        <p>Show that a knee exoskeleton controller trained only in simulation adapts across terrains and speeds on real people, and test whether it reduces the effort of the knee muscles.</p>
+      </div>
+      <div class="callout">
+        <h3>My role</h3>
+        <p>I designed the human-subject experiment. After a metabolic pilot, I rebuilt the outdoor protocol around the study's main question, adaptation across terrain, and helped run the experiments. I am the fifth of six authors (first author: Ilseung Park).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== METHODS ===================== -->
+  <section class="doc-section" id="methods">
+    <div class="container">
+      <h2><span class="num">M</span>Methods</h2>
+      <div class="prose">
+        <p><b>The controller learned to walk with a simulated human, then ran on the real device.</b> The figures show the three steps.</p>
+      </div>
+      <div class="grid2">
+        <figure class="panel">
+          <div class="media white fit"><img src="assets/knee/f28.jpg" alt="Diagram: a policy controls a musculoskeletal model and the exoskeleton; an adversarial motion prior compares simulated motion with human reference motions" loading="lazy"></div>
+          <figcaption class="pbody"><b>1. Learn human-like motion.</b> A policy drives a musculoskeletal model and the exoskeleton. The adversarial motion prior scores how closely the motion matches recorded human walking.</figcaption>
+        </figure>
+        <figure class="panel">
+          <div class="media white fit"><img src="assets/knee/f42.jpg" alt="Diagram: three predefined impedance behaviors (flexion, zero torque, extension) blended by the policy, which also scales stiffness" loading="lazy"></div>
+          <figcaption class="pbody"><b>2. Blend three safe behaviors.</b> The device has three fixed impedance behaviors: flexion, zero torque, and extension. The policy only chooses the blend and the stiffness. We call this soft impedance control.</figcaption>
+        </figure>
+      </div>
+      <div class="prose">
+        <p><b>3. A small student network, trained on the simulated policy's data, runs on the exoskeleton's onboard computer.</b> It reads only the device's own sensors.</p>
+        <p><b>I designed the experiment backward from the claim it had to support.</b> The protocol we started from was a 3-hour outdoor metabolic test per participant. But the main claim was adaptation, not metabolic benefit. After a pilot, I replaced the outdoor metabolic test with one continuous circuit. Effects on knee work and muscle activity were tested indoors instead, on a treadmill ramp.</p>
+      </div>
+      <figure class="figure-card">
+        <img src="assets/knee/f104.jpg" alt="Outdoor circuit with ramp, level ground, and stair segments, and the controller's torque, stiffness, and blend signals over about 35 seconds" loading="lazy">
+        <figcaption><b>The outdoor circuit I designed covers 7 conditions in one pass.</b> Ramp descent, ramp ascent, and level ground at slow and fast speeds, then stair ascent. The traces below show torque, stiffness, and the blend signal changing with each segment.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== RESULTS ===================== -->
+  <section class="doc-section" id="results">
+    <div class="container">
+      <h2><span class="num">R</span>Results</h2>
+      <div class="prose">
+        <p><b>Outdoors, the controller adapted to each terrain and speed on its own.</b> Its torque matched what it had learned in simulation.</p>
+      </div>
+      <figure class="media-hero">
+        <video src="assets/knee/outdoor-walking.mp4" poster="assets/knee/outdoor-walking-poster.jpg" muted loop playsinline preload="metadata" data-autoplay controls aria-label="Walking outdoors on level ground, ramps, and stairs with the knee exoskeleton, with live torque plots"></video>
+      </figure>
+      <figcaption style="margin-bottom:22px;">Level ground, ramps, and stairs. Right panel: motor torque and the blend signal for each leg, with the matching simulation.</figcaption>
+
+      <div class="prose">
+        <p><b>Indoors, on a treadmill ramp, the controller cut the work the knee had to do by 29.1%.</b> Peak activity of the vastus medialis, a main knee-extensor muscle, fell by 13.4%. Both changes were statistically significant.</p>
+      </div>
+      <figure class="figure-card">
+        <img src="assets/knee/f101.jpg" alt="Treadmill ramp ascent results: knee positive work 29.1 percent lower and vastus medialis peak EMG 13.4 percent lower with the exoskeleton on" loading="lazy">
+        <figcaption><b>Ramp ascent, exoskeleton off (gray) vs. on (blue).</b> Top: knee moment and muscle activity over the gait cycle. Bottom: knee positive work and peak muscle activity per participant.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== DISCUSSION ===================== -->
+  <section class="doc-section" id="discussion">
+    <div class="container">
+      <h2><span class="num">D</span>Discussion</h2>
+      <div class="prose">
+        <p><b>A controller trained only in simulation can work across real terrain.</b> This could reduce the human data a new device needs before it can help people outside the lab.</p>
+        <p><b>A short trial built around the main claim gave clearer evidence than a long one.</b> The 45-second circuit shows adaptation in one recording. The 3-hour protocol would have spent most of each session on a secondary question.</p>
+        <p><b>The study also exposed a limit that now drives my own research.</b> Some participants wore the device loosely for comfort, and then the onboard sensors no longer moved with the leg. We asked them to tighten the straps. A device people wear all day cannot rely on that, so I now study how to detect a loose fit from the device's own sensors.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="pager" aria-label="Previous and next project">
+      <a href="hip-exoskeleton.html"><span>← Previous</span>Hip Exoskeleton Hardware</a>
+      <a href="synthetic-torque-study.html" style="text-align:right"><span>Next →</span>Synthetic Torque Study</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="container foot-row">
+    <span>© 2026 Oscar (Yuexin) Luo · Pittsburgh, PA</span>
+    <span class="foot-links">
+      <a href="mailto:oluo@andrew.cmu.edu">Email</a>
+      <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="memo.html">Portfolio memo</a>
+    </span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

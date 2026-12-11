@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume | Oscar Luo</title>
+<meta name="description" content="Resume of Oscar (Yuexin) Luo: education, skills, research experience, work experience, and projects in exoskeleton design and control.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f5fa8'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'%3EOL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="container nav-row">
+    <a class="brand" href="index.html">Oscar Luo <small>Exoskeleton Design &amp; Control</small></a>
+    <nav aria-label="Main">
+      <ul class="navlinks">
+        <li><a href="index.html">About</a></li>
+        <li><a href="resume.html" aria-current="page">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="nav-cta" href="mailto:oluo@andrew.cmu.edu">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="container" id="main">
+  <div class="btn-row no-print" style="margin-top:28px;">
+    <a class="btn" href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Download PDF resume</a>
+    <a class="btn ghost" href="files/oscar-luo-cv.pdf" target="_blank" rel="noopener">Full CV (PDF)</a>
+  </div>
+
+  <article class="resume" itemscope itemtype="https://schema.org/Person">
+    <!-- ===== Left column: what a skimming reader should see first ===== -->
+    <aside>
+      <h1 itemprop="name" style="font-size:1.7rem;margin-bottom:.2rem;">Oscar (Yuexin) Luo</h1>
+      <p class="org" itemprop="jobTitle">Mechanical Engineer · Exoskeleton Design &amp; Control</p>
+
+      <h2>Contact</h2>
+      <div class="side-entry">
+        <span itemprop="address">Pittsburgh, PA</span><br>
+        <a href="mailto:oluo@andrew.cmu.edu" itemprop="email">oluo@andrew.cmu.edu</a><br>
+        <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn profile</a><br>
+        <a href="https://oscar-prise.github.io/">oscar-prise.github.io</a>
+      </div>
+
+      <h2>Skills</h2>
+      <div class="skill-block">
+        <h3>Mechanical Design</h3>
+        <p>SolidWorks (CSWE), Siemens NX, Fusion 360, surface modeling, FEA, design for manufacturing</p>
+      </div>
+      <div class="skill-block">
+        <h3>Prototyping &amp; Manufacturing</h3>
+        <p>3D printing (PLA, PAHT-CF), mill and lathe machining, welding, soldering</p>
+      </div>
+      <div class="skill-block">
+        <h3>Controls &amp; Embedded Systems</h3>
+        <p>Gait-phase estimation, MATLAB/Simulink, STM32, NVIDIA Jetson, Arduino, SPI</p>
+      </div>
+      <div class="skill-block">
+        <h3>Human-Subject Testing</h3>
+        <p>Protocol design, COSMED K5 metabolic testing, Vicon motion capture, Bertec instrumented treadmill, surface EMG</p>
+      </div>
+      <div class="skill-block">
+        <h3>Programming &amp; Simulation</h3>
+        <p>Python, C/C++, C#, OpenSim, SCONE, reinforcement learning (PPO, SAC)</p>
+      </div>
+
+      <h2>Education</h2>
+      <div class="side-entry">
+        <b>M.S. Mechanical Engineering (Research)</b>
+        Carnegie Mellon University<br>
+        Expected May 2027 · GPA 3.96/4.0<br>
+        Focus: Control and Robotics
+      </div>
+      <div class="side-entry">
+        <b>B.S. Mechanical Engineering</b>
+        Virginia Tech<br>
+        May 2023<br>
+        Track: Robotics and Mechatronics
+      </div>
+
+      <h2>Certifications</h2>
+      <div class="side-entry">
+        <b>SOLIDWORKS CAD Design Expert (CSWE)</b>
+        Dassault Systèmes
+      </div>
+    </aside>
+
+    <!-- ===== Right column ===== -->
+    <main>
+      <h2>Summary</h2>
+      <p class="summary">Mechanical engineer with hands-on exoskeleton experience across hardware, control, and human testing. Led a hip exoskeleton through three hardware versions that raised torque without rocking from 12 to 17 N·m and cut walking effort by 12.9% in a pilot. Designs and runs human-subject experiments with metabolic, motion-capture, and EMG measurements.</p>
+
+      <h2>Research Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Hip Exoskeleton Lead Designer</h3><span class="when">Sep 2025 – May 2026</span></div>
+        <p class="org">Metamobility Lab, Carnegie Mellon University · Pittsburgh, PA</p>
+        <ul>
+          <li>Reverse-engineered a commercial hip exoskeleton without manufacturer drawings, cutting device weight from <b>4.2 kg to 3.0 kg in 3 months</b></li>
+          <li>Converted the commercial device to the lab's motor, driver board, and controller, including a motor housing designed in SolidWorks</li>
+          <li>Traced motor rocking to the gap between body and device through <b>26 build–test iterations</b> of 7 pelvis designs in one semester</li>
+          <li>Designed a close-fitting thigh cuff that raised torque before motor rocking from <b>12 N·m to 17 N·m</b> and halved the number of straps</li>
+          <li>Supported a 3-subject pilot in which the third version cut net metabolic rate by <b>12.9%</b> versus walking without the device</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Graduate Researcher, Exoskeleton Control &amp; Sim-to-Real</h3><span class="when">Jun 2026 – Present</span></div>
+        <p class="org">Metamobility Lab, Carnegie Mellon University · Pittsburgh, PA</p>
+        <ul>
+          <li>Implemented and compared <b>3 gait-phase estimators</b> (time-based, piecewise and unified phase-variable) on a hip exoskeleton across treadmill speed changes</li>
+          <li>Diagnosed double-peak torque commands during speed changes, caused by a rolling-average stride period that lagged the true stride</li>
+          <li>Selected heel-strike-triggered time-based assistance as the controller for a fit study, removing feedback from fit-corrupted sensor signals</li>
+          <li>Designed a study that estimates human–exoskeleton fit error from onboard IMU and encoder signals, with motion capture as ground truth</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Graduate Researcher, Human-Subject Experiments</h3><span class="when">Sep 2025 – Present</span></div>
+        <p class="org">Metamobility Lab, Carnegie Mellon University · Pittsburgh, PA</p>
+        <ul>
+          <li>Redesigned the outdoor protocol of a knee exoskeleton study, replacing a <b>3-hour metabolic test</b> per participant with a <b>45-second terrain trial</b></li>
+          <li>Collected metabolic, motion-capture, and treadmill data for a <b>10-participant</b> hip exoskeleton controller study</li>
+          <li>Supported <b>5 human-subject experiments</b> with COSMED K5, Vicon, Bertec treadmill, and surface EMG data collection and processing</li>
+          <li>Mentored <b>3 undergraduate researchers</b>, including one through an FEA study of the thigh structure</li>
+        </ul>
+      </div>
+
+      <h2>Work Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Lab Assistant</h3><span class="when">Apr 2024 – Mar 2025</span></div>
+        <p class="org">Soochow University Embedded Systems Lab · Suzhou, China</p>
+        <ul>
+          <li>Developed SPI communication between 2 microcontrollers and a host computer for a graduate research project</li>
+          <li>Built a C# tool that converts data between characters, binary, decimal, and hex to speed up debugging</li>
+          <li>Soldered components onto <b>68 PCBs</b> for an undergraduate course</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Equipment Engineer</h3><span class="when">Jul 2023 – Dec 2023</span></div>
+        <p class="org">Hounen Solar America Inc. · Orangeburg, SC</p>
+        <ul>
+          <li>Reduced unplanned downtime of a solar-cell stringer soldering machine by <b>40%</b></li>
+          <li>Cut assembly-line blockages from twice a day to <b>once every 3 days</b> using FMEA</li>
+          <li>Wrote standard operating procedures for 4 machines, cutting average training time by <b>50%</b></li>
+          <li>Trained <b>12+ employees</b> to operate machines along the assembly line</li>
+        </ul>
+      </div>
+
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head"><h3><a href="cpg-walkers.html">Legged System CPG Project</a></h3><span class="when">Fall 2026</span></div>
+        <p class="org">Legged Systems course, Carnegie Mellon University · Team of 3</p>
+        <ul>
+          <li>Modeled two spring-mass walkers carrying an object in Simulink, verified against an ode45 reference to within 0.5%</li>
+          <li>Added a CPG-timed push-off that kept the pair walking for <b>60 s</b>, versus a fall at <b>17.8 s</b> without it</li>
+          <li>Confirmed a stable gait with a Poincaré map (largest eigenvalue 0.96) across 200+ simulations</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head"><h3>Musculoskeletal Digital Twin via Reinforcement Learning</h3><span class="when">Feb – May 2026</span></div>
+        <p class="org">Intro to Robot Learning course, Carnegie Mellon University · Team of 3</p>
+        <ul>
+          <li>Compared PPO, SAC, and model-based RL for training a SCONE musculoskeletal model to walk</li>
+          <li>Trained a SAC agent that walked without falling after 20 million steps, while PPO never passed one gait cycle</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head"><h3>DJI RoboMaster Competition, Mechanical Engineer</h3><span class="when">Sep 2021 – May 2023</span></div>
+        <p class="org">Virginia Tech · "Hero" robot sub-team</p>
+        <ul>
+          <li>Redesigned the launcher feed path, cutting weight by <b>67%</b> and assembly time by <b>40%</b></li>
+          <li>Trained 4 new members to turn 3D CAD into CNC-manufacturable parts</li>
+        </ul>
+      </div>
+
+      <h2>Publications</h2>
+      <ul>
+        <li>N. Shoemaker-Trejo, <b>Y. Luo</b>, R. Joshi, J. An, D. Park, A. Young, I. Kang, "Synthesized Assistance Labels Enable Task-Agnostic Hip Exoskeleton Control Without Device-Specific Joint Moment Data," manuscript in preparation.</li>
+        <li>I. Park, I. Choi, R. Joshi, J. An, <b>Y. Luo</b>, I. Kang, "Soft Impedance Learning for Knee Exoskeleton Control," manuscript in preparation.</li>
+      </ul>
+    </main>
+  </article>
+</div>
+
+<footer class="site-foot">
+  <div class="container foot-row">
+    <span>© 2026 Oscar (Yuexin) Luo · Pittsburgh, PA</span>
+    <span class="foot-links">
+      <a href="mailto:oluo@andrew.cmu.edu">Email</a>
+      <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="memo.html">Portfolio memo</a>
+    </span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

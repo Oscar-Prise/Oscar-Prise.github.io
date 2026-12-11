@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synthetic Torque Study | Oscar Luo</title>
+<meta name="description" content="Research study: a task-agnostic hip exoskeleton controller trained on synthesized torque labels, tested on 10 participants.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f5fa8'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'%3EOL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="container nav-row">
+    <a class="brand" href="index.html">Oscar Luo <small>Exoskeleton Design &amp; Control</small></a>
+    <nav aria-label="Main">
+      <ul class="navlinks">
+        <li><a href="index.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-cta" href="mailto:oluo@andrew.cmu.edu">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<nav class="proj-tabs" aria-label="Projects">
+  <div class="container"><ol>
+    <li><a href="hip-exoskeleton.html">1. Hip Exoskeleton Hardware</a></li>
+    <li><a href="knee-amp-study.html">2. AMP Study</a></li>
+    <li><a href="synthetic-torque-study.html" aria-current="page">3. Synthetic Torque Study</a></li>
+    <li><a href="cpg-walkers.html">4. Legged System CPG Project</a></li>
+  </ol></div>
+</nav>
+
+<main id="main">
+  <header class="proj-head">
+    <div class="container">
+      <p class="eyebrow">Project 3 · Research study (IMRD)</p>
+      <h1>Synthetic Torque Study: Hip Exoskeleton Control Without New Data</h1>
+      <p class="summary">We trained a hip exoskeleton controller on synthesized torque labels instead of measured joint moments. Across 10 participants, it cut the metabolic cost of walking by 7–10%, as much as a controller trained on measured data.</p>
+      <dl class="factbox">
+        <div><dt>My role</dt><dd>Metabolic testing, 2nd of 7 authors</dd></div>
+        <div><dt>Team</dt><dd>CMU Metamobility Lab with Georgia Tech</dd></div>
+        <div><dt>Status</dt><dd>Manuscript in preparation</dd></div>
+        <div><dt>Skills used</dt><dd>COSMED K5, Vicon, Bertec treadmill</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <!-- ===================== INTRODUCTION ===================== -->
+  <section class="doc-section" id="introduction">
+    <div class="container">
+      <h2><span class="num">I</span>Introduction</h2>
+      <div class="prose">
+        <p><b>An exoskeleton that only helps at one speed on flat ground is of little use in daily life.</b> People speed up, slow down, and climb slopes. A controller that adapts to any walking task could bring hip exoskeletons out of the lab.</p>
+        <p><b>Today, such controllers are trained on joint moments measured with each device.</b> Collecting that data needs motion capture, force plates, and many hours with participants, and it must be repeated for every new device. That cost slows down every new design.</p>
+      </div>
+      <div class="callout">
+        <h3>Study objective</h3>
+        <p>Train a task-agnostic hip exoskeleton controller from synthesized torque labels, with no device-specific joint-moment data, and test whether it reduces walking effort as much as a controller trained on measured joint moments.</p>
+      </div>
+      <div class="callout">
+        <h3>My role</h3>
+        <p>I helped run the metabolic experiments: COSMED K5 indirect calorimetry, Vicon motion capture, and a Bertec instrumented treadmill. I am the second of seven authors (first author: Nate Shoemaker-Trejo).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== METHODS ===================== -->
+  <section class="doc-section" id="methods">
+    <div class="container">
+      <h2><span class="num">M</span>Methods</h2>
+      <div class="prose">
+        <p><b>We replaced measured torque labels with labels built from known trends in human walking.</b> The study had four steps:</p>
+        <ol>
+          <li>Measured how hip moment changes with speed and incline in an open-source biomechanics dataset.</li>
+          <li>Turned those trends into synthetic torque labels for any walking speed and incline.</li>
+          <li>Trained a temporal convolutional network to predict those labels from the exoskeleton's own sensors.</li>
+          <li>Tested it on 10 participants against zero torque and a joint-moment controller, measuring metabolic cost.</li>
+        </ol>
+      </div>
+      <div class="grid3">
+        <figure class="panel">
+          <div class="media white fit" style="padding:8px;"><img src="portfolio/media/synth-labels.svg" alt="Synthetic torque labels over the gait cycle for level walking from 0.5 to 2.25 m/s; peaks grow and shift with speed" loading="lazy"></div>
+          <figcaption class="pbody"><b>Synthetic labels.</b> The torque peak grows and shifts as walking speed rises from 0.5 to 2.25 m/s.</figcaption>
+        </figure>
+        <figure class="panel">
+          <div class="media white fit" style="padding:8px;"><img src="portfolio/media/synth-hardware.png" alt="Render of the hip exoskeleton with its onboard computer, quasi-direct-drive actuators, and carbon-fiber-reinforced frame" loading="lazy"></div>
+          <figcaption class="pbody"><b>The device.</b> Quasi-direct-drive actuators and an onboard computer that runs the network in real time.</figcaption>
+        </figure>
+        <figure class="panel">
+          <div class="media white fit" style="padding:8px;"><img src="portfolio/media/synth-setup.svg" alt="Participant walking on a treadmill in the hip exoskeleton while a respirometer measures gas exchange" loading="lazy"></div>
+          <figcaption class="pbody"><b>Metabolic testing.</b> Participants walked on a treadmill while a respirometer measured their oxygen use.</figcaption>
+        </figure>
+      </div>
+      <div class="prose">
+        <p><b>Each participant walked in three conditions.</b> These were level walking at 1.2 m/s, a 10° incline at 0.8 m/s, and speed changes from 0.6 to 1.2 m/s. In each condition we compared three controllers: zero torque, the joint-moment controller, and the synthetic-label controller.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESULTS ===================== -->
+  <section class="doc-section" id="results">
+    <div class="container">
+      <h2><span class="num">R</span>Results</h2>
+      <div class="prose">
+        <p><b>The synthetic-label controller cut walking effort by 7–10%, the same as the joint-moment controller.</b> Every reduction against zero torque was statistically significant (p &lt; 0.05).</p>
+      </div>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Condition</th><th>Joint-moment controller</th><th>Synthetic-label controller</th></tr></thead>
+          <tbody>
+            <tr><td>Level, 1.2 m/s</td><td class="num">−9%</td><td class="num">−10%</td></tr>
+            <tr><td>10° incline, 0.8 m/s</td><td class="num">−7%</td><td class="num">−7%</td></tr>
+            <tr><td>Speed change, 0.6 → 1.2 m/s</td><td class="num">−8%</td><td class="num">−8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="figure-card">
+        <picture>
+          <source media="(max-width:820px)" srcset="portfolio/media/synth-metab-stacked.svg">
+          <img src="portfolio/media/synth-metab.svg" alt="Net metabolic rate for zero torque, joint moment, and synthetic controllers across three walking conditions, mean and standard deviation, 10 participants" loading="lazy">
+        </picture>
+        <figcaption><b>Both trained controllers beat zero torque by similar amounts.</b> Net metabolic rate, mean ± SD, n = 10. Change is relative to zero torque.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== DISCUSSION ===================== -->
+  <section class="doc-section" id="discussion">
+    <div class="container">
+      <h2><span class="num">D</span>Discussion</h2>
+      <div class="prose">
+        <p><b>Synthesized labels can stand in for joint moments measured on each device.</b> A new hip exoskeleton could get an adaptive controller without a new round of motion capture and force-plate data.</p>
+        <p><b>The metabolic results come from treadmill walking.</b> Walking outdoors, on stairs, and over longer periods is the natural next test.</p>
+        <p><b>For me, this study was hands-on training in metabolic testing.</b> I learned the workflow with the COSMED K5, Vicon, and the Bertec treadmill, and later used it in the hip exoskeleton pilot and the AMP study.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="pager" aria-label="Previous and next project">
+      <a href="knee-amp-study.html"><span>← Previous</span>AMP Study</a>
+      <a href="cpg-walkers.html" style="text-align:right"><span>Next →</span>Legged System CPG Project</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="container foot-row">
+    <span>© 2026 Oscar (Yuexin) Luo · Pittsburgh, PA</span>
+    <span class="foot-links">
+      <a href="mailto:oluo@andrew.cmu.edu">Email</a>
+      <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="memo.html">Portfolio memo</a>
+    </span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

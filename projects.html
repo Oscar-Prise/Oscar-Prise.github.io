@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Oscar Luo</title>
+<meta name="description" content="Oscar (Yuexin) Luo, M.S. mechanical engineering researcher at Carnegie Mellon. Exoskeleton hardware design, controls, and human-subject testing.">
+<meta property="og:title" content="Oscar Luo | Exoskeleton Design and Control Engineer">
+<meta property="og:description" content="Hip exoskeleton hardware, learning-based exoskeleton control, and human-subject testing at Carnegie Mellon's Metamobility Lab.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f5fa8'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'%3EOL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="container nav-row">
+    <a class="brand" href="index.html">Oscar Luo <small>Exoskeleton Design &amp; Control</small></a>
+    <nav aria-label="Main">
+      <ul class="navlinks">
+        <li><a href="index.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-cta" href="mailto:oluo@andrew.cmu.edu">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Projects</p>
+        <h1>Four Projects in Wearable Robotics</h1>
+        <p>The design project follows the IDEC format: Introduction, Design, Evaluation, Conclusion. The three research projects follow IMRD: Introduction, Methods, Results, Discussion. Each page states my role first.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="hip-exoskeleton.html">
+          <div class="card-media"><video src="portfolio/media/running.mp4" poster="portfolio/media/running-poster.jpg" muted loop playsinline preload="metadata" data-autoplay aria-label="Running in the hip exoskeleton"></video></div>
+          <div class="card-body">
+            <p class="label">Design project · Lead hardware designer</p>
+            <h3>Hip Exoskeleton Hardware</h3>
+            <p>Three versions that stop the motor rocking on the body and cut walking effort.</p>
+            <p class="card-result">17 N·m without rocking · −12.9% metabolic rate</p>
+            <span class="card-more">Read the project →</span>
+          </div>
+        </a>
+        <a class="card" href="knee-amp-study.html">
+          <div class="card-media"><video src="assets/knee/outdoor-walking.mp4" poster="assets/knee/outdoor-walking-poster.jpg" muted loop playsinline preload="metadata" data-autoplay aria-label="Walking outdoors with the knee exoskeleton"></video></div>
+          <div class="card-body">
+            <p class="label">Research study · Experiment designer</p>
+            <h3>AMP Study: Knee Exoskeleton Trained in Simulation</h3>
+            <p>I designed the human experiment that tests a controller across ramps, stairs, and speeds.</p>
+            <p class="card-result">3-hour protocol replaced by a 45-second trial</p>
+            <span class="card-more">Read the project →</span>
+          </div>
+        </a>
+        <a class="card" href="synthetic-torque-study.html">
+          <div class="card-media contain"><img src="portfolio/media/synth-hardware.png" alt="Render of the hip exoskeleton used in the synthetic torque study" loading="lazy"></div>
+          <div class="card-body">
+            <p class="label">Research study · Metabolic testing</p>
+            <h3>Synthetic Torque Study: Hip Control Without New Data</h3>
+            <p>A hip controller trained on synthesized torque labels, tested on 10 people.</p>
+            <p class="card-result">7–10% lower metabolic rate than zero torque</p>
+            <span class="card-more">Read the project →</span>
+          </div>
+        </a>
+        <a class="card" href="cpg-walkers.html">
+          <div class="card-media contain"><video src="assets/cpg/pair-walk.mp4" poster="assets/cpg/pair-walk-poster.jpg" muted loop playsinline preload="metadata" data-autoplay aria-label="Simulation of two spring-mass walkers carrying an object"></video></div>
+          <div class="card-body">
+            <p class="label">Research project · Legged Systems course</p>
+            <h3>Legged System CPG Project</h3>
+            <p>Two simulated walkers carrying an object fall into step once each gets a rhythmic push-off.</p>
+            <p class="card-result">Walks 60 s vs. falling at 17.8 s without the CPG</p>
+            <span class="card-more">Read the project →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container foot-row">
+    <span>© 2026 Oscar (Yuexin) Luo · Pittsburgh, PA</span>
+    <span class="foot-links">
+      <a href="mailto:oluo@andrew.cmu.edu">Email</a>
+      <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="memo.html">Portfolio memo</a>
+    </span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

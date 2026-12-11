@@ -3,158 +3,152 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Personal portfolio and project dossier for exoskeleton design engineer Oscar Luo.">
-<meta property="og:title" content="Oscar Luo">
-<meta property="og:description" content="Mechanical engineer building exoskeletons — hardware and control, roughly 60/40.">
+<title>Oscar Luo | Exoskeleton Design and Control Engineer</title>
+<meta name="description" content="Oscar (Yuexin) Luo, M.S. mechanical engineering researcher at Carnegie Mellon. Exoskeleton hardware design, controls, and human-subject testing.">
+<meta property="og:title" content="Oscar Luo | Exoskeleton Design and Control Engineer">
+<meta property="og:description" content="Hip exoskeleton hardware, learning-based exoskeleton control, and human-subject testing at Carnegie Mellon's Metamobility Lab.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ctext%20y%3D%220.9em%22%20font-size%3D%2290%22%3E%E2%9A%99%EF%B8%8F%3C/text%3E%3C/svg%3E">
-<title>Oscar Luo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f5fa8'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'%3EOL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="grain"></div>
-
 <a class="skip-link" href="#main">Skip to content</a>
 
-<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
-  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="3" y="5" width="18" height="14" rx="1"></rect>
-    <path d="M4 6.5l8 6 8-6"></path>
-  </symbol>
-</svg>
-
 <header class="site-nav">
-  <div class="nav-row">
-    <a class="brand" href="index.html#top">
-      <span class="gear icon-only" style="display:inline-block;width:1.1rem;height:1.1rem;"><svg viewBox="0 0 200 200" class="gear-icon"><polygon class="gear-poly" data-teeth="10" data-outer="92" data-inner="72" style="stroke-width:8;"></polygon><circle class="gear-hub" cx="100" cy="100" r="28" style="stroke-width:8;"></circle></svg></span>
-      OSCAR LUO
-    </a>
-    <ul class="navlinks">
-      <li><a class="navlink active" href="index.html">About</a></li>
-      <li><a class="navlink" href="work.html">Work</a></li>
-      <!-- Outside the Lab — dropped for now per Oscar, 2026-09-16. Uncomment to restore.
-      <li><a class="navlink" href="outside.html">Outside the Lab</a></li>
-      -->
-    </ul>
+  <div class="container nav-row">
+    <a class="brand" href="index.html">Oscar Luo <small>Exoskeleton Design &amp; Control</small></a>
+    <nav aria-label="Main">
+      <ul class="navlinks">
+        <li><a href="index.html" aria-current="page">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="nav-cta" href="mailto:oluo@andrew.cmu.edu">Contact</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- ============ HERO / ABOUT ============ -->
-  <div id="top"></div>
-  <section class="hero">
+  <!-- ========== ABOUT ME ========== -->
+  <section class="hero" id="about">
     <div class="container hero-grid">
       <div>
-        <p class="eyebrow">M.S. Mechanical Engineering · Carnegie Mellon · Metamobility Lab</p>
-        <h1>Oscar Luo</h1>
-        <p class="lede">I'm a mechanical engineer building exoskeletons. At Carnegie Mellon's Metamobility Lab I led hip exoskeleton design from Sep 2025 to May 2026, and now work on the sim-to-real gap caused by how an exoskeleton fits each wearer. M.S. in progress, after a B.S. from Virginia Tech.</p>
-        <div class="hero-ctas">
-          <a class="btn" href="#story">Read How I Got Here ↓</a>
-          <a class="btn ghost" href="work.html">See the Work ↓</a>
+        <p class="eyebrow">About Me</p>
+        <h1>Oscar (Yuexin) Luo</h1>
+        <p class="lede">I am a mechanical engineer who designs and tests exoskeletons. As an M.S. researcher in Carnegie Mellon's Metamobility Lab, I led the hardware design of a hip exoskeleton through three versions, from CAD and machining to metabolic testing on people.</p>
+        <p>I also design human-subject experiments and build the controllers that tell an exoskeleton where its wearer is in the gait cycle. Before CMU, I kept a solar-cell production line running as an equipment engineer and built embedded firmware in a university lab. I am looking for an engineering role on a wearable-robotics team, where hardware, control, and human testing meet.</p>
+        <div class="btn-row">
+          <a class="btn" href="projects.html">See my projects</a>
+          <a class="btn ghost" href="resume.html">Read my resume</a>
         </div>
-        <p class="hero-note">Open to industry robotics/controls roles and continued research.</p>
-      </div>
-      <div class="hero-gear-wrap">
-        <div class="hero-photo-frame">
-          <img src="images/oscar-photo.jpg" alt="Oscar Luo" loading="eager">
-        </div>
-      </div>
-    </div>
-    <div class="container doc-strip">
-      <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
-      <a href="files/oscar-luo-cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-      <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="mailto:oluo@andrew.cmu.edu"><svg class="icon-sm" style="width:.9rem;height:.9rem;"><use href="#i-mail"></use></svg>oluo@andrew.cmu.edu</a>
-    </div>
-  </section>
-
-  <!-- ============ STORY (merged from story.html, 2026-10-17) ============ -->
-  <section class="plate" id="story">
-    <div class="container">
-      <div class="plate-head reveal">
-        <h2>How I Got Here</h2>
-      </div>
-      <div class="timeline story-timeline story-body">
-        <div class="tl-entry">
-          <div class="tl-meta"><span class="tl-dates">Before engineering</span>Warhammer &amp; Halo</div>
-          <div>
-            <div class="tl-role">The pull</div>
-            <p class="story-summary">Warhammer and Halo got me hooked on exoskeletons before I knew the field existed.</p>
-            <div class="story-full">
-              <p>I grew up on Warhammer and Halo, which is probably the honest answer for why exoskeletons pulled at me before I understood what the field actually was.</p>
-            </div>
-          </div>
-        </div>
-        <div class="tl-entry">
-          <div class="tl-meta"><span class="tl-dates">B.S. · May 2023</span>Virginia Tech</div>
-          <div>
-            <div class="tl-role">A rejection that set the direction</div>
-            <p class="story-summary">A robotics lab at Virginia Tech turned me down — the wake-up call to commit to the field.</p>
-            <div class="story-full">
-              <p>In undergrad at Virginia Tech, I was doing fairly traditional mechanical engineering coursework, and I hadn't found my direction yet. I applied to a robotics lab and got rejected — I simply wasn't competitive enough at the time. That rejection turned out to be the reason I'm here now. It was the wake-up call I needed to actually commit to the field instead of drifting through it.</p>
-            </div>
-          </div>
-        </div>
-        <div class="tl-entry">
-          <div class="tl-meta"><span class="tl-dates">Jul 2023 – Mar 2025</span>Industry, then an embedded systems lab</div>
-          <div>
-            <div class="tl-role">Finding the gap</div>
-            <p class="story-summary">Two jobs off the path showed me what I was missing, so I built a mechatronics foundation in an embedded systems lab.</p>
-            <div class="story-full">
-              <p>After graduating, I took a couple of jobs that didn't line up with what I wanted (see my <a href="work.html#work-earlier">work history</a>), and realized how much I was missing to actually build an exoskeleton myself. At the time, I thought the gap was hardware, electronics, and control — full stop. So I took an <a href="work.html#work-soochow">embedded systems research position</a> specifically to build that mechatronics foundation before going further.</p>
-            </div>
-          </div>
-        </div>
-        <div class="tl-entry">
-          <div class="tl-meta"><span class="tl-dates">2025 – present</span>Carnegie Mellon · Metamobility Lab</div>
-          <div>
-            <div class="tl-role">The list was incomplete</div>
-            <p class="story-summary">At CMU's Metamobility Lab I learned exoskeleton control is about human intent and biomechanics, not only hardware and control theory.</p>
-            <div class="story-full">
-              <p>I came to Carnegie Mellon to study control and close what I thought was the last gap. I ended up in the <a href="work.html#project-hip-exoskeleton">Metamobility Lab</a>, and getting close to real exoskeleton hardware showed me the field is further from what I'd imagined than I expected — and that my three-part list was incomplete.</p>
-              <p>Exoskeleton control isn't automotive or humanoid control. It's not really about PID or nonlinear control theory the way I'd assumed — it's about mapping human intent into assistance, in real time, for a person who's wearing the result. And underneath all of it, you need to understand human biomechanics, not just hardware and software.</p>
-            </div>
-          </div>
+        <div class="contact-line">
+          <span>Pittsburgh, PA</span>
+          <a href="mailto:oluo@andrew.cmu.edu">oluo@andrew.cmu.edu</a>
+          <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
         </div>
       </div>
-      <button class="story-toggle" type="button" hidden aria-expanded="false">Read the full story ↓</button>
-      <div class="story-close">
-        <blockquote class="thesis">Hardware and control carry equal weight. Great hardware with bad control still feels inhuman to move in. Great control on the wrong hardware never reaches anyone.</blockquote>
-        <p>That's the balance I'm building toward now — roughly 60% hardware, 40% control, combined.</p>
-        <div class="hero-ctas" style="margin-top:1rem;">
-          <a class="btn" href="work.html">See the Work ↓</a>
-        </div>
+      <div class="hero-photo">
+        <img src="images/oscar-photo.jpg" alt="Portrait of Oscar Luo">
       </div>
     </div>
   </section>
 
-  <!-- ============ SKILLS ============ -->
-  <section class="plate" id="skills">
+  <!-- ========== KEY RESULTS ========== -->
+  <section class="section alt" id="results">
     <div class="container">
-      <div class="plate-head reveal">
+      <div class="section-head">
+        <h2>Results at a Glance</h2>
+        <p>Measured outcomes from my hip exoskeleton work, September 2025 to May 2026.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>17 N·m</b><span>torque with no motor rocking, up from 12 N·m</span></div>
+        <div class="stat"><b>4.2 → 3.0 kg</b><span>device weight cut in 3 months by reverse-engineering a commercial exoskeleton</span></div>
+        <div class="stat"><b>−12.9%</b><span>net metabolic rate vs. walking without the device (3-subject pilot)</span></div>
+        <div class="stat"><b>26</b><span>build–test iterations in one semester to find the cause of rocking</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-head">
         <h2>Skills</h2>
+        <p>The three skills an exoskeleton team needs most, and where I have used them.</p>
       </div>
-      <div class="skill-groups reveal">
-        <div class="skill-group">
-          <div class="skill-group-name">Software</div>
-          <div class="tag-row"><span class="tag">SolidWorks</span><span class="tag">Siemens NX</span><span class="tag">Fusion 360</span><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">OpenSim</span><span class="tag">SCONE</span><span class="tag">Vicon</span></div>
+      <div class="skill-grid">
+        <div class="skill-card">
+          <h3>Mechanical Design for Wearables</h3>
+          <p>SolidWorks (CSWE certified), surface modeling to the body, FEA, design for 3D printing and CNC machining.</p>
+          <ul class="tags"><li>SolidWorks</li><li>Siemens NX</li><li>FEA</li><li>Rapid prototyping</li></ul>
         </div>
-        <div class="skill-group">
-          <div class="skill-group-name">Programming Languages</div>
-          <div class="tag-row"><span class="tag">Python</span><span class="tag">C/C++</span><span class="tag">C#</span><span class="tag">Linux CLI</span><span class="tag">PowerShell</span></div>
+        <div class="skill-card">
+          <h3>Controls &amp; Embedded Systems</h3>
+          <p>Gait-phase estimation on hardware, simulation-trained controllers, and microcontroller communication.</p>
+          <ul class="tags"><li>MATLAB/Simulink</li><li>Python</li><li>C/C++</li><li>STM32</li><li>Jetson</li></ul>
         </div>
-        <div class="skill-group">
-          <div class="skill-group-name">Manufacturing</div>
-          <div class="tag-row"><span class="tag">Rapid Prototyping</span><span class="tag">3D Printing</span><span class="tag">Soldering</span><span class="tag">Mill &amp; Lathe Machining</span><span class="tag">Welding</span></div>
+        <div class="skill-card">
+          <h3>Human-Subject Testing</h3>
+          <p>Protocol design, metabolic testing, motion capture, EMG, and data processing on 5 lab studies.</p>
+          <ul class="tags"><li>COSMED K5</li><li>Vicon</li><li>Bertec treadmill</li><li>EMG</li><li>OpenSim</li></ul>
         </div>
-        <div class="skill-group">
-          <div class="skill-group-name">Embedded Systems</div>
-          <div class="tag-row"><span class="tag">STM32</span><span class="tag">Jetson</span><span class="tag">Arduino</span></div>
-        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section alt" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured Projects</h2>
+        <p>Two design projects and two research studies. Each page shows what I did, how we measured it, and what it achieved.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="hip-exoskeleton.html">
+          <div class="card-media"><video src="portfolio/media/running.mp4" poster="portfolio/media/running-poster.jpg" muted loop playsinline preload="metadata" data-autoplay aria-label="Running in the hip exoskeleton"></video></div>
+          <div class="card-body">
+            <p class="label">Design project · Lead hardware designer</p>
+            <h3>Hip Exoskeleton Hardware</h3>
+            <p>Three versions that stop the motor rocking on the body and cut walking effort.</p>
+            <p class="card-result">17 N·m without rocking · −12.9% metabolic rate</p>
+            <span class="card-more">Read the project →</span>
+          </div>
+        </a>
+        <a class="card" href="knee-amp-study.html">
+          <div class="card-media"><video src="assets/knee/outdoor-walking.mp4" poster="assets/knee/outdoor-walking-poster.jpg" muted loop playsinline preload="metadata" data-autoplay aria-label="Walking outdoors with the knee exoskeleton"></video></div>
+          <div class="card-body">
+            <p class="label">Research study · Experiment designer</p>
+            <h3>AMP Study: Knee Exoskeleton Trained in Simulation</h3>
+            <p>I designed the human experiment that tests a controller across ramps, stairs, and speeds.</p>
+            <p class="card-result">3-hour protocol replaced by a 45-second trial</p>
+            <span class="card-more">Read the project →</span>
+          </div>
+        </a>
+        <a class="card" href="synthetic-torque-study.html">
+          <div class="card-media contain"><img src="portfolio/media/synth-hardware.png" alt="Render of the hip exoskeleton used in the synthetic torque study" loading="lazy"></div>
+          <div class="card-body">
+            <p class="label">Research study · Metabolic testing</p>
+            <h3>Synthetic Torque Study: Hip Control Without New Data</h3>
+            <p>A hip controller trained on synthesized torque labels, tested on 10 people.</p>
+            <p class="card-result">7–10% lower metabolic rate than zero torque</p>
+            <span class="card-more">Read the project →</span>
+          </div>
+        </a>
+        <a class="card" href="cpg-walkers.html">
+          <div class="card-media contain"><video src="assets/cpg/pair-walk.mp4" poster="assets/cpg/pair-walk-poster.jpg" muted loop playsinline preload="metadata" data-autoplay aria-label="Simulation of two spring-mass walkers carrying an object"></video></div>
+          <div class="card-body">
+            <p class="label">Research project · Legged Systems course</p>
+            <h3>Legged System CPG Project</h3>
+            <p>Two simulated walkers carrying an object fall into step once each gets a rhythmic push-off.</p>
+            <p class="card-result">Walks 60 s vs. falling at 17.8 s without the CPG</p>
+            <span class="card-more">Read the project →</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
@@ -163,14 +157,15 @@
 
 <footer class="site-foot">
   <div class="container foot-row">
-    <span>
-      <svg class="foot-gear" viewBox="0 0 200 200" style="display:inline-block;vertical-align:middle;margin-right:.5rem;"><polygon class="gear-poly" data-teeth="10" data-outer="92" data-inner="72" style="stroke-width:8;"></polygon><circle class="gear-hub" cx="100" cy="100" r="26" style="stroke-width:8;"></circle></svg>
-      Oscar Luo — Under construction, August 2026
+    <span>© 2026 Oscar (Yuexin) Luo · Pittsburgh, PA</span>
+    <span class="foot-links">
+      <a href="mailto:oluo@andrew.cmu.edu">Email</a>
+      <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="memo.html">Portfolio memo</a>
     </span>
-    <span>Pittsburgh, PA</span>
   </div>
 </footer>
-
-<script src="js/main.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>

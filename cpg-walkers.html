@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legged System CPG Project | Oscar Luo</title>
+<meta name="description" content="Research project: two spring-mass walkers carrying an object, kept walking by central pattern generators.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f5fa8'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Georgia'%3EOL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="container nav-row">
+    <a class="brand" href="index.html">Oscar Luo <small>Exoskeleton Design &amp; Control</small></a>
+    <nav aria-label="Main">
+      <ul class="navlinks">
+        <li><a href="index.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-cta" href="mailto:oluo@andrew.cmu.edu">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<nav class="proj-tabs" aria-label="Projects">
+  <div class="container"><ol>
+    <li><a href="hip-exoskeleton.html">1. Hip Exoskeleton Hardware</a></li>
+    <li><a href="knee-amp-study.html">2. AMP Study</a></li>
+    <li><a href="synthetic-torque-study.html">3. Synthetic Torque Study</a></li>
+    <li><a href="cpg-walkers.html" aria-current="page">4. Legged System CPG Project</a></li>
+  </ol></div>
+</nav>
+
+<main id="main">
+  <header class="proj-head">
+    <div class="container">
+      <p class="eyebrow">Project 4 · Research project (IMRD)</p>
+      <h1>Legged System CPG Project: Two Walkers Carrying One Object</h1>
+      <p class="summary">When two people carry an object together, they often fall into step. We modeled each person as a spring-mass walker and gave each one a central pattern generator (CPG). The CPG pair walked for the full 60 s, while the passive pair fell after 17.8 s.</p>
+      <dl class="factbox">
+        <div><dt>My role</dt><dd>First author, team of 3</dd></div>
+        <div><dt>When</dt><dd>Fall 2026</dd></div>
+        <div><dt>Course</dt><dd>Legged Systems, Carnegie Mellon</dd></div>
+        <div><dt>Skills used</dt><dd>Simulink, MATLAB, stability analysis</dd></div>
+      </dl>
+      <figure class="media-hero" style="background:#fff;border:1px solid var(--line);">
+        <video src="assets/cpg/pair-walk.mp4" poster="assets/cpg/pair-walk-poster.jpg" muted loop playsinline preload="metadata" data-autoplay controls aria-label="Animation of two spring-mass walkers joined to an object by spring-damper arms, each with a CPG clock, and their footfall pattern"></video>
+      </figure>
+      <figcaption>The model in motion. Two walkers (green, red) hold an object (black) through spring-damper arms. The dial above each walker is its CPG clock; the bars below show which feet are on the ground.</figcaption>
+    </div>
+  </header>
+
+  <!-- ===================== INTRODUCTION ===================== -->
+  <section class="doc-section" id="introduction">
+    <div class="container">
+      <h2><span class="num">I</span>Introduction</h2>
+      <div class="prose">
+        <p><b>Falling into step with a partner is a skill that wearable and collaborative robots need too.</b> An exoskeleton strapped to its user and a robot carrying a load with a person are both coupled systems. A simple model of when two partners lock in step shows what each one must supply to stay there.</p>
+        <p><b>An earlier passive model reproduces human carrying patterns, but it cannot keep walking.</b> Lanini et al. (2017) modeled each carrier as a spring-mass walker. The arms between walker and object lose energy at every step, and nothing puts it back, so the pair slows down and falls.</p>
+        <p><b>Humans use three stepping patterns when they carry together.</b> In pace, the partners step together. In trot, they step half a stride apart. In diagonal sequence, the lag is about 225°, about five-eighths of a stride.</p>
+      </div>
+      <div class="callout">
+        <h3>Project objective and hypotheses</h3>
+        <p>Supply the missing energy with a CPG that times a small push-off in each walker, then test two hypotheses. <b>H1:</b> each walker settles into one stable gait and returns to it after a push. <b>H2:</b> the coupled pair falls into one shared rhythm, and a clock mismatch between the walkers pushes the lag toward diagonal sequence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== METHODS ===================== -->
+  <section class="doc-section" id="methods">
+    <div class="container">
+      <h2><span class="num">M</span>Methods</h2>
+      <div class="prose">
+        <p><b>Each walker is a point mass on two spring legs, and its CPG adds a 1 cm push-off in late stance.</b> A damper in each leg removes energy; the push-off puts the same amount back. The CPG is a clock that resets each time a foot lands.</p>
+        <p><b>We built the model in Simulink and checked it two ways.</b> Step times matched an <code>ode45</code> reference to within 0.5%. An energy balance stayed constant to within 0.2 J.</p>
+        <p><b>We ran 246 simulations in five sets.</b> We varied the starting lag between the walkers, the starting phase of each clock, the ratio of the two clock speeds (0.90 to 1.20), and the walkers' body sizes. A Poincaré map at the top of each stride tested whether each gait was stable.</p>
+      </div>
+      <div class="table-wrap prose">
+        <table class="data">
+          <thead><tr><th>Parameter</th><th>Symbol</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Body mass</td><td><i>m</i></td><td class="num">80 kg</td></tr>
+            <tr><td>Leg length</td><td><i>l</i><sub>0</sub></td><td class="num">1 m</td></tr>
+            <tr><td>Leg stiffness</td><td><i>k</i></td><td class="num">14 kN/m</td></tr>
+            <tr><td>Leg damping</td><td><i>c</i></td><td class="num">100 N·s/m</td></tr>
+            <tr><td>Object mass</td><td><i>m</i><sub>o</sub></td><td class="num">8 kg</td></tr>
+            <tr><td>Push-off length</td><td>Δ<i>l</i></td><td class="num">1 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESULTS ===================== -->
+  <section class="doc-section" id="results">
+    <div class="container">
+      <h2><span class="num">R</span>Results</h2>
+      <div class="prose">
+        <p><b>The CPG kept the pair walking on a stable limit cycle, supporting H1.</b> The passive pair fell after 39 steps (17.8 s); the CPG pair walked 131 steps in 60 s at 1.12 m/s. The largest eigenvalue of the stride map was 0.96, below 1, so small disturbances die out.</p>
+      </div>
+      <figure class="figure-card">
+        <img src="assets/cpg/H1.png" alt="Left: steps over time, passive pair falls at about 40 steps while the CPG pair continues to 131 steps. Right: return map of apex speed, CPG pair crosses the diagonal with slope below one" loading="lazy">
+        <figcaption><b>The CPG pair keeps walking and returns to one speed.</b> (A) Steps over time from a 60° start. (B) Apex speed at one stride vs. the next; the CPG line crosses the diagonal with a slope below one, so the gait is stable.</figcaption>
+      </figure>
+
+      <div class="prose">
+        <p><b>With matched clocks, every pair ended up stepping together.</b> None of the 24 runs fell. Each lag moved toward 0° (pace) or 180° (trot), and none settled near 225°. The video shows six starting lags converging over 120 s.</p>
+      </div>
+      <figure class="media-hero" style="background:#fff;border:1px solid var(--line);">
+        <video src="assets/cpg/lag-sweep.mp4" poster="assets/cpg/lag-sweep-poster.png" muted loop playsinline preload="metadata" data-autoplay controls aria-label="Six simulated walker pairs with different starting lags; the lag plot shows every pair converging to 0 or 180 degrees"></video>
+      </figure>
+      <figure class="figure-card">
+        <img src="assets/cpg/fig_matched.png" alt="Left: stride lag over 60 seconds for 12 starts, all moving to 0 or 180 degrees. Right: lag change per stride fits minus 1.22 sine of twice the lag" loading="lazy">
+        <figcaption><b>Stepping together attracts; half a step apart repels.</b> (A) Lag over time for each start. (B) The lag changes by about −1.22 sin(2Δφ) degrees per stride, so 0° and 180° are stable and 90° and 270° are unstable.</figcaption>
+      </figure>
+
+      <div class="prose">
+        <p><b>A clock mismatch did not move the lag toward diagonal sequence, so the second part of H2 is not supported.</b> With clock ratios from 0.90 to 1.15, the pair stayed locked within 6° of stepping together. Walkers of different body size never locked at all.</p>
+      </div>
+      <figure class="figure-card">
+        <img src="assets/cpg/gaits.png" alt="Footfall bars: humans show pace, trot and diagonal sequence; the model reproduces pace and trot, but diagonal sequence drifts back to trot" loading="lazy">
+        <figcaption><b>The model reproduces pace and trot, but not diagonal sequence.</b> Left: human footfalls from Lanini et al. (2017). Right: our model; its diagonal-sequence lag drifts back to 180°.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== DISCUSSION ===================== -->
+  <section class="doc-section" id="discussion">
+    <div class="container">
+      <h2><span class="num">D</span>Discussion</h2>
+      <div class="prose">
+        <p><b>A small, well-timed push-off is enough to keep a coupled pair walking.</b> A 1 cm leg extension supplied the energy that the passive model lacked.</p>
+        <p><b>Diagonal sequence probably needs partners that differ.</b> Our two walkers are identical, and that symmetry allows stable lags only at 0°, 90°, 180°, and 270°. Real partners differ in size and in front and back roles.</p>
+        <p><b>The touchdown reset made the clock almost irrelevant.</b> Resetting at every step kept the gait robust, but it also erased a 15% clock mismatch. Without the reset the pair was fragile: 7 of 14 mismatched runs fell.</p>
+        <p><b>The next steps would break the symmetry.</b> These include walkers fitted to real subjects, arm forces fed into each clock, and a 3-D model that can tell pace from trot. The same question applies to an exoskeleton and its wearer: what must each partner supply, and sense, to stay in step?</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="pager" aria-label="Previous and next project">
+      <a href="synthetic-torque-study.html"><span>← Previous</span>Synthetic Torque Study</a>
+      <a href="resume.html" style="text-align:right"><span>Next →</span>Resume</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="container foot-row">
+    <span>© 2026 Oscar (Yuexin) Luo · Pittsburgh, PA</span>
+    <span class="foot-links">
+      <a href="mailto:oluo@andrew.cmu.edu">Email</a>
+      <a href="https://www.linkedin.com/in/yuexin-luo-496149250/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="files/oscar-luo-resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      <a href="memo.html">Portfolio memo</a>
+    </span>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
